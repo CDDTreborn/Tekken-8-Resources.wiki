@@ -276,7 +276,12 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
    CH: Character
    SK: Skeletal Mesh
    SKT: Skeleton
-   T_: Texture
+   T: Texture
+
+## Asset Types
+
+    SK/Skeletal Mesh: 3d mesh that is parented to a skeletal rig such as characters, special items, and other objects using rig-based animations.
+    SM/Static Mesh: 3d mesh that has no skeletal rig and is often used for simple accessories, projectiles, and stage assets. Animations are typically simple movements or shape keys if any.
 
 ## Textures
 
