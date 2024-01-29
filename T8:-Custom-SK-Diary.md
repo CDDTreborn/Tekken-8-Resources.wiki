@@ -33,7 +33,11 @@ Base: Using custom ue5, fmodel, blender
             d. Reference SKT derived from SK_CH_empty_msl 
 
             e. RESULT: All bones looked much worse than in previous attempts.
-            
+
+        1c. Import with 3ds Settings A
+
+<img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/cf5ddd48-0912-4f2d-b700-19cddac4b449 width=50% height=50%>
+
         2. No Bone Orientation
 
             a. Scale to 100, Scene scale .01, Unit CM
