@@ -4,7 +4,11 @@ Base: Using custom ue5, fmodel, blender
 
     A. Export from Fmodel
 
-    B. Import psk to Blender
+    Ba. Import to 3ds Max, use ActiveX Script, Export Settings:
+
+![image](https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/3de90f01-fb5d-4c6b-8eb9-fa4499d07f0a)
+
+    Bb. Import psk to Blender
 
         1a. Re-Orient Bones
 
