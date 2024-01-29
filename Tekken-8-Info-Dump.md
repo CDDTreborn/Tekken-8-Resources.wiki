@@ -397,6 +397,26 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
     zbr - Reina - Zebra
 
 
+# ID Color Values 
+
+4 Values
+- 04: .050
+- 03: .212
+- 02: .521
+- 01: 1.0
+
+3 Values
+- 03: .328
+- 02: .665
+- 01: 1.0
+
+2 Values
+- 02: .212
+- 01: 1.0
+
+1 Value
+01: 1.0
+
 # Stage Names
 
 
