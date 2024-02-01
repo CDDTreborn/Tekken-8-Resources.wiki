@@ -19,8 +19,15 @@ BAD: Content > Universal > Shared > T_CoolestTextureEva_C
 
 GOOD: Content > Universal > Shared > uni > T_CoolestTextureEva_C
 
-Another thing we can use as modders is the fact that UE assumes the parent material is properly set up and verifies it at runtime by working or not. What t
+Another thing we can use as modders is the fact that UE assumes the parent material is properly set up and verifies it at runtime by working or not. 
 
+Here is an example Material from the UE docs called M_WalnutFloor
+![image](https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/267f7cf4-e026-4742-889f-189063599cec)
+
+There is only one parameter available called "Roughness" and we have no clue how to set the material up or have access to the textures. What we can do is create a dummy material which is just a material with the same name as M_WalnutFloor and place it where it belongs in the file structure in editor. We can then open it up and add a "Roughness" parameter and plug it in. You can plug it into any slot even if its greyed out lol. It will look like this: 
+![image](https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/d7ee104a-dc89-4588-abb7-b1daf8c3ecb6)
+
+We then make a MI from this dummy version and we can make it more or less rough. UE will look at the parent, grab all that info, then look at the MI and see what parameters have been changed, then load without issue. When we put this MI into our mod we must be sure to NOT INCLUDE the dummy M_Waln
 
 
 
