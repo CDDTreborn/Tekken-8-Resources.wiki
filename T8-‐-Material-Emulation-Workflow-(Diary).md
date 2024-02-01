@@ -1,14 +1,36 @@
+# Introduction
 In normal UE development you can make your own materials and they will work as well as you create them. In modding, we are governed by the way the developers made the materials and can then make alterations based on the initial structure. This can be very confusing if you have never modded or only done your own developments. This guide is focused on Tekken 8 modding but may be useful when working with other materials.
 
-Key Words:
-1. Material (M) - These are assets that establish how textures are applied to your mesh, allow for tweaking of additional parameters like roughness and intensity, and can also include functions to do special things or incorporate stuff from outside of the material itself. 
+# Basic Info
 
-2. Material Instance (MI) - These are derived from the materials and allow a dev to create variations of the original material. All elements of the material it was derived from automatically flow down to this material instance and some can then be edited to create unlimited variation of the base material.
+I can try and explain how materials work but it's much easier to go to the source: https://docs.unrealengine.com/5.2/en-US/unreal-engine-materials/
 
-3. Parent (M/MI) - A parent material acts similar to parents in real life. Everything the parent has will be given to its children so any parameters or functions included in the material will flow down to the children automatically (e.g. material instances); however, what can be changed is dependent on what's in the parent. Keep in mind that more than 1 child can come from a parent and a child of that parent call also be the parent to another child. The inheritance of parent elements continue and include the changes of the parent above it. Also note that a parent can be either a M or MI but there must always be a M at the top of the hierarchy.
+# Dirty MI
 
-4. Child (MI) - These are the variations created from the parent. The biggest difference will be that you don't typically add anything new to material (excluding some override options) but can alter certain parameters inherited from its parent.
+Now that you know a bit more about how UE handles materials we can look at how to use that info when modding.
 
-5. Parameters and Constants - These are specific nodes within the M that are used to assign specific properties to things. Constants are values and settings that are established in the base material and cannot be changed in any of the MI it is a parent to. Parameters are the exact opposite and allow the dev to make changes. The possible changes may be unlimited or limited.
+With UE we can rely a lot on references and UE's assumptions. So if we look at a MI that has a texture parameter. That is simply telling UE/T8 to go to the path referenced in the MI and load the texture then apply whatever changes or calculations are set in the MI parameters. UE pulls that path information based on where it is placed in the folder structure.
 
-6. Dirty MI - This is a term I came up with to describe how modders can create an ugly version of a material that allows them to alter the parameters of a MI but not have to rebuild the entire material. These can be done very well and be used in the editor and give the modder 1:1 feedback on what it will look like in the game or be really dirty and look nothing like it will in the game. 
+Let's say in-game there is a texture called _T_CoolestTextureEva_C_ and it's located at Content > Universal > Shared > uni. In our editor we need to create that same folder path and place a texture asset called _T_CoolestTextureEva_C_. The in-game picture can be a giraffe and our editor picture can be just a black square. When we load the game with our MI and the reference it will load _T_CoolestTextureEva_C_ and it will be a giraffe. 
+
+BAD: Content > Universal > Shared > uni > T_CoolesttTextureEva_C
+
+BAD: Content > Universal > Shared > T_CoolestTextureEva_C
+
+GOOD: Content > Universal > Shared > uni > T_CoolestTextureEva_C
+
+Another thing we can use as modders is the fact that UE assumes the parent material is properly set up and verifies it at runtime by working or not. What t
+
+
+
+
+
+
+
+
+
+
+
+
+
+
