@@ -1,4 +1,27 @@
-Trial and Error Tree: 
+# Current Workflow
+
+1. Identify if the mesh you will be replacing has a .msl and .prp SK or just a .msl.
+2. Extract the SK(s) and import to Blender
+- If you have not setup Blender for use with Unreal then look a the custom mesh guide for tekken 7 on [TekkenMods website](tekkenmods.com). Go to the section that shows how to fix a specific python document.
+- Tip: Name the Armatures to indicate if they are for the msl or prp. Its not necessary but helps.
+3. Rig your custom/customized mesh (cmesh) to the .msl armature. 
+- Simplest method is to line it up and weight transfer from the in game msl mesh to the cmesh then parent "Auto Deform".
+- Tip: If you did any scaling of the armatures or mesh when lining them up be sure to apply all transforms before weight painting.
+4. Make sure the custom mesh is properly parented.
+- Tip: Go into pose mode, grab the base bone and move it around. If the mesh doesn't move or doesn't look right then you need to fix it.
+5. If the mesh you are replacing uses only .msl then you are done with this part. If not, then duplicate the cmesh and repeat step 3 but with prp.
+6. Material slots seem to be a big deal in T8 so clean yours up before exporting by removing any unused material slots from the mesh. 
+7. Export Blender
+- (Insert Settings Image)
+8. Import to UE
+- (Insert Settings Image1)
+
+
+
+
+
+
+# Trial and Error Tree: 
 
 Base: Using custom ue5, fmodel, blender
 
