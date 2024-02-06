@@ -38,3 +38,7 @@ Hip_prp
 
 ![image](https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/e9bf5b10-6b54-4138-8d33-3051f7b168f8)
 ![image](https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/7727e5b0-5aae-4563-97cd-6e762407a87d)
+![image](https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/b5fda344-de0d-404a-bf6e-e1003ad91022)
+![image](https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/738e427f-12c7-4cbc-a9d5-10f8320f04a2)
+
+
