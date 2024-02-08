@@ -28,9 +28,7 @@ Link to original post: https://discord.com/channels/463113467738456067/120466927
 # Convert mp4 to USMs
 1. Create a new folder in this same directory with any name. For example: "ToUSM"
 2. Copy the output.mp4 and paste it inside this new folder
-
     _NOTE: Check the vanilla video you are replacing for its dimensions/framerate. This might avoid issues if you match that same resolution/fps in your custom video. I've tested replacing 30fps vanilla videos with 60fps custom videos and it worked fine._
-
 3. Place the ff-prompt.bat inside the FFmpeg folder, next to the bin folder
 4. Double-click it
 5. Type this inside the command window that appears: `ffmpeg -i ./ToUSM/output.mp4 ./ToUSM/output%03d.tga`  and press enter
