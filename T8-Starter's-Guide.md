@@ -13,7 +13,7 @@ This guide is aimed at getting you started with modding T8 and setting up any ne
 | 1. | Create a new blank project. | |
 | 2. | Go to project settings. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/b14c2d60-66a2-4fb8-9914-8ad5821d6087 width=50%> |
 | 3. | Search for "chunks" and make sure "Generate Chunks" is checked. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/8af70182-4b29-409b-825d-940ac2886224 >
-| 4. | Select Packaging under the Project Section on the left side and make sure "Use Paks" and "Use Io Store" is checked | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/7542431e-2d4c-49ec-a8bf-15ffde0bf8f3 width=100%> | 
+| 4. | Select Packaging under the Project Section on the left side and make sure "Use Paks" and "Use Io Store" is checked. Also make sure the "Build Configuration" is set to "Shipping" | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/bb24a9d8-25cd-47cd-8dac-92ffaebe0011> | 
 | X. | Go to editor preferences | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/62473128-8931-4ba6-a449-950d77702aeb width=50%> |
 | X. | Search for "assign" and make sure "Allow ChunckID Assignments is checked. | ![image](https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/09e9d8a5-f93e-4cab-bc47-c63c81ad0a40) |
 
