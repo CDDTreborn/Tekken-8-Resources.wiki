@@ -400,14 +400,14 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 # ID Color Values 
 
 4 Values
-- 04: .050
-- 03: .212
-- 02: .521
+- 04: 0.050
+- 03: 0.212
+- 02: 0.521
 - 01: 1.0
 
 3 Values
-- 03: .328
-- 02: .665
+- 03: 0.328 / 0.089
+- 02: 0.665 / 0.397
 - 01: 1.0
 
 2 Values
