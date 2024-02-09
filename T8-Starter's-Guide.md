@@ -18,6 +18,14 @@ This guide is aimed at getting you started with modding T8 and setting up any ne
 | X. | Go to editor preferences | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/62473128-8931-4ba6-a449-950d77702aeb width=50%> |
 | X. | Search for "assign" and make sure "Allow ChunckID Assignments is checked. | ![image](https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/09e9d8a5-f93e-4cab-bc47-c63c81ad0a40) |
 | X. | Now perform an initial package. The first time takes the longest so it's best to just get it out of the way before you start modding. This will also let you know that everything is set up and working.
-| X. | To package, Go To Platforms > Windows > Package Project. NOTE: Make sure the package mode is set to "Use Project Setting (Shipping)" or Select the "Shipping". | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/e94d2a0c-6486-4df0-877c-9eebfcb9621a> |
+| X. | To package, Go To Platforms > Windows > Package Project. NOTE: Make sure the package mode is set to "Use Project Setting (Shipping)" or Select "Shipping". | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/e94d2a0c-6486-4df0-877c-9eebfcb9621a> |
+| X. | Set the save folder to your root project folder. In my example, the project is called "MyProject". If you are using Koenji's project it is called "Polaris" | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/40fdc59e-a6c4-492d-8428-ea96b136c5dd> |
+| X. | A small box will show up in the bottom right to show that your packaging is in progress. You also have the option to cancel the process at any time. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/f797983d-62c3-4ca8-9851-84764cb5c207> |
+| X. | If you want to watch the progress you can open up the "Output Log" Window. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/821608ee-0870-4e69-81ea-e05b694b9ccf width=50% > |
+| X. | The Output Log is where you may able to identify errors and also confirm that the build was successful. For me, I watch it because I'm impatient and I"m eager to see it finish XD. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/97bf0efe-b957-4259-aa59-6aa261aa180d> |
+
+
+
+
 
 
