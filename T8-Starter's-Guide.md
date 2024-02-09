@@ -28,7 +28,7 @@ This guide is aimed at getting you started with modding T8 and setting up any ne
 # Folder Setup in UE
 
 ## Pre-requisites
-1. [Fmodel](https://fmodel.app/) or Umodel 
+1. [Fmodel](https://fmodel.app/) or [Umodel](https://www.gildor.org/en/projects/umodel) [Umodel with UE5 Materials Setup](https://github.com/CDDTreborn/Tekken-8-Resources/raw/main/umodel_win32_t8.7z). Umodel
 
 
 
