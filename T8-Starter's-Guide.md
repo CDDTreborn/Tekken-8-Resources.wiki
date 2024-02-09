@@ -23,6 +23,13 @@ This guide is aimed at getting you started with modding T8 and setting up any ne
 | X. | A small box will show up in the bottom right to show that your packaging is in progress. You also have the option to cancel the process at any time. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/f797983d-62c3-4ca8-9851-84764cb5c207> |
 | X. | If you want to watch the progress you can open up the "Output Log" Window. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/821608ee-0870-4e69-81ea-e05b694b9ccf width=50% > |
 | X. | The Output Log is where you may able to identify errors and also confirm that the build was successful. For me, I watch it because I'm impatient and I"m eager to see it finish XD. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/97bf0efe-b957-4259-aa59-6aa261aa180d> |
+| X. | Once the package is done, go to the folder that you selected. The path to your cooked mod files will be: (Your Project Name)\Windows\(Your Project Name)\Content\Paks | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/8da1fd2e-fa6a-4833-bec3-ccbde8812645> |
+
+# Folder Setup in UE
+
+## Pre-requisites
+1. [Fmodel](https://fmodel.app/) or Umodel
+
 
 
 
