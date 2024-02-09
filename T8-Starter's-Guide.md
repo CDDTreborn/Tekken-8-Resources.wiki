@@ -28,7 +28,7 @@ This guide is aimed at getting you started with modding T8 and setting up any ne
 # Folder Setup in UE
 
 ## Pre-requisites
-1. [Fmodel](https://fmodel.app/) or Umodel
+1. [Fmodel](https://fmodel.app/) or Umodel 
 
 
 
