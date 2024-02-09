@@ -25,10 +25,21 @@ This guide is aimed at getting you started with modding T8 and setting up any ne
 | X. | The Output Log is where you may able to identify errors and also confirm that the build was successful. For me, I watch it because I'm impatient and I"m eager to see it finish XD. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/97bf0efe-b957-4259-aa59-6aa261aa180d> |
 | X. | Once the package is done, go to the folder that you selected. The path to your cooked mod files will be: (Your Project Name)\Windows\(Your Project Name)\Content\Paks | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/8da1fd2e-fa6a-4833-bec3-ccbde8812645> |
 
-# Folder Setup in UE
+# Base Skeleton (SKT) Setup in UE
 
 ## Pre-requisites
-1. [Fmodel](https://fmodel.app/) or [Umodel](https://www.gildor.org/en/projects/umodel) [Umodel with UE5 Materials Setup](https://github.com/CDDTreborn/Tekken-8-Resources/raw/main/umodel_win32_t8.7z). Umodel
+1. [Fmodel](https://fmodel.app/) or [Umodel](https://www.gildor.org/en/projects/umodel) [Umodel with UE5 Materials Setup](https://github.com/CDDTreborn/Tekken-8-Resources/raw/main/umodel_win32_t8.7z). These tools allow you to extract assets from the game but also provide a look at the folder structure of the game.
+2. [Blender PSK Import Addon](https://github.com/CDDTreborn/Tekken-8-Resources/raw/main/io_import_scene_unreal_psa_psk_280%20(1).7z). To install, unzip from the folder, due the typical blender install method, but choose the extracted .py file when you hit the Install option.
+
+## Base SKT from Fmodel to Blender
+|   |   |  |
+| - | -- | -- |
+| 1. | _In this example, I'll be using Fmodel._ Navigate to Content > Character > Item > shared > skeleton. Then right-click and save SK_CH_base_dummy_msl as psk. Repeat for SK_CH_base_dummy_prp. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/5e49e5dd-7d09-49ed-ae47-76b002c88be4 > |
+| X. | Open Blender and import SK_CH_base_dummy_msl.psk and SK_CH_base_dummy.prp using the .psk addon. These are my import settings. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/cde5cc20-c695-4cc1-8cb5-75ad6fb490ab> | 
+| X. | Set up your Blendor scene for export. In the Scene Tab of the outliner, Set the unit scale to "0.01" and length to "centimeters" | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/85e890bf-f737-46e5-b663-91b9e33717e4> |
+
+
+
 
 
 
