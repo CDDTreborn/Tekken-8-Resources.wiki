@@ -296,7 +296,29 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
         RMA: Roughness / Metallic / AO
         
         H: Height Map
+    
+    Item/Chars
 
+        _C: Base Color
+
+        _add_C: Color Add... I typically blend-multiply at .50 still need to study exactly why this exists.
+
+        _RMA: Roughness Metallic Ambient Occlusion (no sRGB)
+
+        _OBD: Opacity, (B), Dirt Mask (no sRGB)
+
+        _TSE: Translucency (Emissiion Opacity), Specular, Emissive Color Mask (no sRGB)
+
+        _ID: ID Color Mask (no sRGB)
+
+        _N: Normal Map
+
+        _AN: Normal Map (RG), AO (B Channel)
+
+        _RAD: 
+
+        _PC: Pattern Color (Color and Alpha of the pattern)
+    
     Fac/Face
 
         C: Color
