@@ -315,7 +315,7 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 
         _AN: Normal Map (RG), AO (B Channel)
 
-        _RAD: 
+        _RAD: Roughness, Ambient Occlusion, Dirt
 
         _PC: Pattern Color (Color and Alpha of the pattern)
     
