@@ -368,6 +368,8 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 
     cml - Yoshimitsu - Camel
 
+    cm0 - Common Male
+
     crw - Zafina - Crow
 
     ctr - Claudio - Caterpillar
@@ -381,6 +383,8 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
     grf - Paul - Giraffe
 
     grl - Kazuya - Gorilla
+
+    got - Azazael
 
     hms - Lily - Hamster
 
@@ -415,6 +419,10 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
     ttr - Panda - ???
 
     wlf - Lee - Wolf
+
+    xxa - Angel Jin
+
+    xxb - Devil Kazuya
 
     zbr - Reina - Zebra
 
