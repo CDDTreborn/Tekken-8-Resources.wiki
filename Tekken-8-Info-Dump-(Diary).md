@@ -347,7 +347,29 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 
 
 
+# Material Naming Abbreviations (Credit: Information found by Salt)
 
+    Item Material Instance naming:
+        _AN = Anisotropy shading model
+        _SS = Subsurface shading model
+        _cube = Use CubeMap
+        _EA = Use Emissive Animation
+        _FRN = Use Fresnel
+        _layered = Use Substrate
+        _STC = Use Iridescent
+        _IRM = Use Iridescent, Use 3D Iridescent
+        _IRU = Use Iridescent, Use 3D Iridescent, 2D/3D Switch
+        _mask = Masked blend mode
+        _maskD = Masked blend mode, Use Dither Mask
+        _maskDT = Masked blend mode, Use Dither Mask, TwoSided
+        _maskDTS = Masked blend mode, Use Dither Mask, TwoSided, Use TwoSidedSign (flips normalmap on backface)
+        _maskT = Masked blend mode, TwoSided
+        _maskTS = Masked blend mode, TwoSided, Use TwoSidedSign (flips normalmap on backface)
+        _T = TwoSided
+        _LT = Disable BaseNormal_B, Disable RMA_B
+        _trans = Translucent blend mode, Use CubeMap
+        _transT = Translucent blend mode, Use CubeMap, TwoSided
+        _UVA = Use UV Animation
 
 
 # Character Names and IDs
