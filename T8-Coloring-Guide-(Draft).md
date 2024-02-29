@@ -1,3 +1,5 @@
+# Using reference to In-Game material instance (MI) and Customize Item (CI)
+
 ## Step 1: Identify the SplitNumberPerChannel
 
 <details><summary>How to Find the split channel in Fmodel</summary>
@@ -62,6 +64,28 @@ parts and ID13 (completely filled white); this may not give you the results you 
 
 So the easiest SNPC to utilize would be one that is RGBA/0001. This is simply a full black texture.
 
+</details>
+
+## Step 3. Identify the Colorable Slots in the Customize_Item asset (CI)
+<details><summary> How to identify the colorable slots</summary>
+
+</details>
+
+## Step 4. Setup your MI
+
+<details>
+<summary>
+</summary>
+</details>
+
+## Step 5. Chunk your mod for use
+<details>
+<summary>Data Asset Label Method
+</summary>
+</details>
+<details>
+<summary>Right-Click Assign Method
+</summary>
 </details>
 
 
