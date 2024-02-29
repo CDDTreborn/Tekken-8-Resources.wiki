@@ -1,6 +1,27 @@
+## Step 1: Identify the SplitNumberPerChannel
 
+<details><summary>How to Find the split channel in Fmodel</summary>
 
-Step 1: Create a proper ID Map
+1. Navigate to the SK you want to look at and double click on it. 
+2. A new window will open up that shows the SK with a listing of materials on the bottom left of the window.
+3. If you select one of the MI listed the information about the MI will change on the right side of the window.
+4. Look for the SplitNumberPerChannel on the right side. It will have a colored box beside it. Hover over the box and it 
+will show you the breakdown. For example: R: 2, G: 2, B: 0, A: 0.
+
+This same process can be done by navigating to a specific material instance. It will just show the material by itself instead
+of the SK and the other MI on the SK.
+
+Another option is to look at the data of the MI. When you click on an asset in Fmodel it will open up another window if the 
+asset can be viewed but it will also open up the data for the asset in the section right next to where you clicked on it. If 
+you started by looking at the SK you will need to look through the data for the MI which will have a link. You can then click 
+on the link and a new tab will be created showing the data for that MI. You can search for "split" to locate the SNPC values.
+
+Of course if you started at the MI just search the data for "split" since you are already at your destination.
+
+Note: Not all MI use the SNPC parameter and in those cases the default ID map is typically just full red (1.0). 
+</details>
+
+## Step 2: Create a proper ID Map
 
 <details> <summary> T8 ID Map Breakdown </summary> 
 
