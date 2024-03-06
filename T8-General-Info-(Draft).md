@@ -2,7 +2,7 @@
 
 ## Pre-Requisites:
 
-1. FModel: https://fmodel.app/
+1. FModel: https://fmodel.app/ or umodel [link](https://github.com/CDDTreborn/Tekken-8-Resources/raw/main/umodel_win32_t8.7z) / https://www.gildor.org/en/projects/umodel
 2. T8 Mapping File: https://github.com/CDDTreborn/Tekken-8-Resources/blob/main/Mappings.usmap
 3. Tekken 8
 4. Custom UE5.2 Pre-compiled [T8 Starter Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Starter's-Guide) or the public version of ue 5.2 if you only want to do sound and texture mods: https://www.unrealengine.com/en-US/download 
