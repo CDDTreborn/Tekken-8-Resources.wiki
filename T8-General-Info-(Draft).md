@@ -7,12 +7,13 @@
 3. Tekken 8
 4. Custom UE5.2 Pre-compiled [T8 Starter Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Starter's-Guide) or the public version of ue 5.2 if you only want to do sound and texture mods: https://www.unrealengine.com/en-US/download 
 5. Plenty of Storage Space
-6. Patience
+6. Patience, Peers. Check out the ModdingZaibatsu Discord for other T8 Modders
+7. Where to seek info: Moddingzaibatsu discord (tutorials and chat), tekkenmods.com (guides), this Github, and for anything about UE5 and Blender the landscape of Google and Youtube will be your best friend.
 
 ## Recommended Software
 
 1. Blender (Free 3d program): https://www.blender.org/
-2. PhotoShop or Alternative (e.g. Photopea.com is free online photoshop alternative and Gimp)
+2. PhotoShop or Alternative (e.g. Photopea.com is a free online Photoshop alternative and Gimp)
 3. WWise if you doing sound modding: https://www.audiokinetic.com/en/products/wwise/
 4. Blender .psk importer: https://github.com/DarklightGames/io_scene_psk_psa
 
