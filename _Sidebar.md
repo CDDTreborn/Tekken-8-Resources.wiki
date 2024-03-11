@@ -1,0 +1,1 @@
+https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-Info-Dump-(Diary)
