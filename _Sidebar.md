@@ -6,6 +6,7 @@
 ### Intermediate
 - [T8 Extract models with correct weights (gltf) created by Amaso](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Extract-models-with-correct-weights-(gltf)-created-by-Amaso)
 - [Replacing USMS created by BruhLookAtThis](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-%E2%80%90-Replacing-USMS-%E2%80%90-created-by-BruhLookAtThis)
+- [Peeks Tool to Import Assets from JSON](https://github.com/peek6/Json2DA/tree/tekken8)
 
 ### Advanced
 - [T8 Stage Modding - Basic Concept](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-%E2%80%90-Stage-Modding)
