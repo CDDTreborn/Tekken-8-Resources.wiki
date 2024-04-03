@@ -458,8 +458,8 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 - 01: 1.0
 
 3 Values
-- 03: 0.328 / 0.089
-- 02: 0.665 / 0.397
+- 03: 0.089
+- 02: 0.397
 - 01: 1.0
 
 2 Values
