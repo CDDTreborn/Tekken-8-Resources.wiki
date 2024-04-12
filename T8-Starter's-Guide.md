@@ -29,6 +29,9 @@ This guide is aimed at getting you started with modding T8 and setting up any ne
 
 ## Pre-requisites
 1. [Fmodel](https://fmodel.app/) or [Umodel](https://www.gildor.org/en/projects/umodel) [Umodel with UE5 Materials Setup](https://github.com/CDDTreborn/Tekken-8-Resources/raw/main/umodel_win32_t8.7z). These tools allow you to extract assets from the game but also provide a look at the folder structure of the game.
+
+[FModel Setup Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Resources-%E2%80%90-FModel-Setup-and-Basic-Use.)
+
 2. [Blender PSK Import Addon](https://github.com/CDDTreborn/Tekken-8-Resources/raw/main/io_import_scene_unreal_psa_psk_280%20(1).7z). To install, unzip from the folder, due the typical blender install method, but choose the extracted .py file when you hit the Install option.
 3. If you have not set your Blender for Tekken modding, go to [TekkenMods.com Custom Mesh Guide](https://tekkenmods.com/guide/51/importing-custom-meshes-to-tekken-7-using-blender) and scroll down to the Working in Blender section. Follow the instructions to fix Blender FBX export issues.
 
