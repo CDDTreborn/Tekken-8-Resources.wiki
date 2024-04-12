@@ -1,8 +1,7 @@
 This guide is aimed at getting you started with modding T8 and setting up any necessary software.
 
 # Install Custom UE5
-1. Link to full build instructions
-2. Or download the pre-built version: [Part 1](https://drive.google.com/file/d/1724ggmrpdGmG1TSuhCj7cSNJiHG7rUKp/view?usp=drive_link)
+Pre-compiled version: [Part 1](https://drive.google.com/file/d/1724ggmrpdGmG1TSuhCj7cSNJiHG7rUKp/view?usp=drive_link)
 [Part 2](https://drive.google.com/file/d/12F3lRWO1apSAC6PLo5L4q_bHUVXKPP5W/view?usp=drive_link)
 
 <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/7da50b1a-d4e5-45e3-8e25-0cef9ef9f61e width=50% height=50%>
