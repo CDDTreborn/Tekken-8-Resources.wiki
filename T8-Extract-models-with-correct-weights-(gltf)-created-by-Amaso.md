@@ -15,6 +15,8 @@ Part A) Extracting the models
 1) Download Umodel_materials from the link below, then extract it to the same folder as regular umodel (otherwise you'll get an error related to missing DLLs)
 Umodel Materials: https://drive.google.com/file/d/1ASv4e16j709QbcS6HzzPOZ1C6ZO7DvaX/view
 Original Umodel: https://www.gildor.org/en/projects/umodel
+Github link: https://github.com/CDDTreborn/Tekken-8-Resources/raw/main/umodel_win32_t8.7z
+
 2) Navigate to /Game/Character/Item/model/ , and find the model you need (check the list attached here, I forgot who made it, sorry) 
 3) Right click on the folder you want to extract and export the model as GLTF, use the settings in the screenshot.
  
