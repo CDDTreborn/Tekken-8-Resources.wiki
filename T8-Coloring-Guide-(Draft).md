@@ -69,6 +69,57 @@ So the easiest SNPC to utilize would be one that is RGBA/0001. This is simply a 
 ## Step 3. Identify the Colorable Slots in the Customize_Item asset (CI)
 <details><summary> How to identify the colorable slots</summary>
 
+When looking at the CI it is essentially split into two sections: DesignAssignArray and PerMaterialAssignArray(?).
+
+The DesignAssignArray is used to set the default color for a particular indexed colorable ID. This section is best to be completed after setting up the PerMaterialAssignArray.
+
+Setting up the PerMaterialAssign Array.
+
+Add an array item and select a material instance that is included on your mesh that you wish to be colorable. Then add 16 items to your index array (0-15). Note: Indices start at 0 so ID01 is Index 0 of the array.
+
+Now, based on your ID Map and SNPC you will start to setup the coloring.
+
+As an example lets use a MI_ch_example_A.
+
+- SNPC: 2222
+- All IDs are colorable.
+- In the CI perMaterialAssignArray you will set the color for Indices 0-1, 4-5, 8-9, and 12-13.
+
+You also need to setup the color slot index to make sure it's properly set to a selectable color slot. In this example we would set it up as follows:
+
+ID - Index - Slot
+01 - 0 - 0
+02 - 1 - 1
+05 - 4 - 2
+06 - 5 - 3
+09 - 8 - 4
+10 - 9 - 5
+13 - 12 - 6
+14 - 13 - 7
+
+Make sure to check the following boxes for each color index. For all non-colorable slots do nothing.
+
+Now let's add another MI called MI_ch_example_B.
+
+- SNPC: 3,2,4,1
+- Colorable IDs: 01-02, 06, 09, and 11.
+- In the CI perMaterialAssignArray you will set the color for Indices 0-2, 4-5, and 8-13.
+- You will only set the color slot index for the colorable items. Keep in mind the slot index will now continue from where the previous material left off (7)
+
+ID - Index - Slot
+01 - 0 - 8
+02 - 1 - 9
+03 - 2 - NULL
+05 - 4 - NULL
+06 - 5 - 10
+09 - 8 - 11
+10 - 9 - NULL
+11 - 10 - 12
+12 - 11 - NULL
+13 - 12 - NULL
+
+Once the material IDs are all set then you need to go back to the DesignAssignArray and set the default colors. Make sure that the colors you set for each index match the slot index you set up in the 
+
 </details>
 
 ## Step 4. Setup your MI
