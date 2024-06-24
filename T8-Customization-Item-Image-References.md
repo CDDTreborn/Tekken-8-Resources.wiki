@@ -19,3 +19,13 @@
 ![](https://github.com/CDDTreborn/Tekken-8-Resources/blob/imgs/CUS_CH_ITEM_B.png)
 
 </details>
+
+<details>
+<summary> Customize Sets Previews </summary>
+
+![](https://github.com/CDDTreborn/Tekken-8-Resources/blob/imgs/CustomizeSets_a.png)
+![](https://github.com/CDDTreborn/Tekken-8-Resources/blob/imgs/CustomizeSets_a.png)
+![](https://github.com/CDDTreborn/Tekken-8-Resources/blob/imgs/CustomizeSets_a.png)
+![](https://github.com/CDDTreborn/Tekken-8-Resources/blob/imgs/CustomizeSets_a.png)
+
+</details>
