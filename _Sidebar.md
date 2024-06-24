@@ -14,6 +14,7 @@
 - [UE5 Material Inheritance Diagram](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/UE5-Material-Inheritance-Diagram)
 - [T8: Rig Breakdown](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8:-Rig-Breakdown)
 - [T8 Emulated Materials](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-Emulated-Materials)
+- [T8 Customization Item Image References](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Customization-Item-Image-References)
 
 ### Documents in Draft Status
 - [T8-Coloring-Guide-(Draft)](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Coloring-Guide-(Draft))
