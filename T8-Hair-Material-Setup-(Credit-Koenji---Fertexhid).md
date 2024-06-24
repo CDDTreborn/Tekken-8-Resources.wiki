@@ -1,4 +1,4 @@
-Fixing Colored Hair slots:
+# Fixing Colored Hair slots:
 The issue was related to Material Slot Names, the material slot names are EXTREMELY important.
 They seem to follow a very loose naming convention in the office but the main thing to consider is that:
 
@@ -22,4 +22,5 @@ and that worked.
 
 Additionally, you cannot have any material slot share the same material slot name, so having two things called bottom_ColorSlave1 will confuse the colouring system they have setup and the game will default to colouring only one of the materials (which will most likely be the first known index) 
 
-![Demo A](https://mega.nz/file/h2U0hITA#q5HRKGr_CLx8GwulhrbHhx-nM9xAeNqcXjjfTWkg8r4)
+![](https://github.com/CDDTreborn/Tekken-8-Resources/blob/imgs/koenji_hair_guide_01.png)
+![](https://github.com/CDDTreborn/Tekken-8-Resources/blob/imgs/koenji_hair_guide_02.png)
