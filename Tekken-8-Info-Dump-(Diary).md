@@ -349,7 +349,8 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 
 # Material Naming Abbreviations (Credit: Information found by Salt)
 
-    Item Material Instance naming:
+<details><summary>Item Material Instance Prefix/Suffix</summary>
+
         _AN = Anisotropy shading model
         _SS = Subsurface shading model
         _cube = Use CubeMap
@@ -371,83 +372,52 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
         _transT = Translucent blend mode, Use CubeMap, TwoSided
         _UVA = Use UV Animation
 
+</details>
 
 # Character Names and IDs
+<details><summary> Character Abbreviation Table </summary>
 
-    aml - Jun - Animal
-    
-    ant - Jin - Ant
+| Character Name | Abbreviation |
+|--|--|
+| Alisa | mnt | 
+| Angel Jin | xxa | 
+| Asuka | der | 
+| Azazael | got | 
+| Azucena | cat |
+| Bryan | cht  | 
+| Claudio | ctr | 
+| Common Female | cf0 | 
+| Common Male | cm0 | 
+| Dragunov | kmd | 
+| Dummy | dek |
+| Devil Jin | swl | 
+| Devil Kazuya | xxb |
+| Devil Reina | x28 |  
+| Eddy | dog | 
+| Feng | klw | 
+| Hwoarang | snk | 
+| Jack 8 | ccn |
+| Jin | ant |
+| Kazuya | grl |
+| King | pgn | 
+| Kuma | rbt | 
+| Lars | lzd | 
+| Law | pig | 
+| Lee | wlf | 
+| Leo | ghp |
+| Leroy | jly | 
+| Lili | hms | 
+| Ling | rat | 
+| Nina | kal | 
+| Paul | grf | 
+| Panda | ttr |
+| Reina | zbr | 
+| Shaheen | hrs | 
+| Steve | bsn |
+| Yoshimitsu | cml |
+| Zafina | crw | 
 
-    bbn - Raven - Babboon
-
-    bsn - Steve - Bison
-
-    cat - Azucena - Cat
-
-    ccn - Jack - Cocoon
-
-    cht - Bryan - Cheetah
-
-    cml - Yoshimitsu - Camel
-
-    cm0 - Common Male
-
-    crw - Zafina - Crow
-
-    ctr - Claudio - Caterpillar
-
-    dek - Practice Dummy - Dummy
-
-    der - Asuka - Deer
-
-    ghp - Leo - Grass Hopper
-
-    grf - Paul - Giraffe
-
-    grl - Kazuya - Gorilla
-
-    got - Azazael
-
-    hms - Lily - Hamster
-
-    hrs - Shaeen - Horse
-
-    jly - Leroy - Jelly Fish
-
-    kal - Nina - Koala
-
-    klw - Feng - Killer Whale
-
-    kmd - Dragunov - Komodo Dragon
-
-    lon - Victor - Lion
-
-    lzd - Lars - Lizard
-
-    mnt - Alisa - Manatee
-
-    pgn - King - Pigeon
-
-    pig - Law - Pig
-
-    rat - Ling - Rat
-    
-    rbt - Kuma - Rabbit
-
-    snk - Hwoarang - Snake
-
-    swl - Devil Jin - Swallow
-
-    ttr - Panda - ???
-
-    wlf - Lee - Wolf
-
-    xxa - Angel Jin
-
-    xxb - Devil Kazuya
-
-    zbr - Reina - Zebra
-
+</details>
 
 # ID Color Values 
 
