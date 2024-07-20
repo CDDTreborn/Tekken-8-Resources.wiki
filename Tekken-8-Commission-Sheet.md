@@ -57,7 +57,7 @@ Discount rates apply on future orders once the conditions are met. Project Disco
 <details><summary>Payment Methods</summary>
 I accept PayPal, Venmo, and CashApp. All prices are in USD.
 Projects under $25 require full payment upfront.
-Projects over $25 require 50% deposit upfront and full payment before receiving any Work-in-Progress or finished works.
+Projects over $25 require a 50% deposit upfront and full payment before receiving any Work-in-Progress or finished works. The deposit is based on the total price before any discount is applied.
 </details>
 
 <details><summary> Cancellation Policy </summary>
@@ -65,6 +65,7 @@ Projects over $25 require 50% deposit upfront and full payment before receiving 
 Either party may cancel at any time before receipt of any portion of the requested work. 
 If the client cancels, half of the total cost will be reimbursed minus any transaction fees (proof of fees will be provided).
 If the creator cancels, the full amount paid will be reimbursed unless deliveries have already been provided; in that case, half the value of the delivered work will be refunded including associated processing fees.
+If a discount was provided then the amount of the refund will be based on the total after the discount.
 
 </details>
 
