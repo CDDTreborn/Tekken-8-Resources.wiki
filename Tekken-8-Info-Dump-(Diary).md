@@ -420,7 +420,7 @@ Tables of different abbreviations in the game for various assets
 | Leroy | jly | ? |
 | Lili | hms | ? |
 | Lidia | ? | ? |
-| Ling | rat | ? |
+| Ling | rat | 5 |
 | Nina | kal | ? |
 | Paul | grf | ? |
 | Panda | ttr | ? |
