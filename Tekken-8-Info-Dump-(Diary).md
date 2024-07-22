@@ -283,23 +283,29 @@ EffectCharacterItem (ECI_)
 Tables of different abbreviations in the game for various assets
 
 <details><summary>Prefix and Suffix</summary>
+
 |Prefix|Asset|Suffix|
 |--|--|--|
 |CH:|Character| |
 |SK:|Skeletal Mesh| |
 |SKT:|Skeleton| |
 |T:|Texture| |
+
 </details>
 
 <details><summary>Asset Types</summary>
+
+|Suffix|Texture Info|
 |--|--|
 |SK/Skeletal Mesh|3d mesh that is parented to a skeletal rig such as characters, special items, and other objects using rig-based animations.|
 |SM/Static Mesh|3d mesh that has no skeletal rig and is often used for simple accessories, projectiles, and stage assets. Animations are typically simple movements or shape keys if any.|
+
 </details>
 
-Textures Suffixes
+### Textures Suffixes
 
 <details><summary>Har/Hair</summary>
+
 |Suffix|Texture Info|
 |--|--|
 |ADI|Alpha / Depth / ID Map (strand)|
@@ -307,9 +313,11 @@ Textures Suffixes
 |SCM|Scalp Mask|
 |RMA|Roughness / Metallic / AO|
 |H|Height Map|
+
 </details>
 
 <details><summary>Item/Chars</summary>
+
 |Suffix|Texture Info|
 |--|--|
 |_C|Base Color|
@@ -322,9 +330,11 @@ Textures Suffixes
 |_AN|Normal Map (RG), AO (B Channel)|
 |_RAD|Roughness, Ambient Occlusion, Dirt|
 |_PC|Pattern Color (Color and Alpha of the pattern)|
+
 </details>
 
 <details><summary>Fac/Face</summary>
+
 |Suffix|Texture Info|
 |--|--|
 |C|Color|
@@ -335,9 +345,11 @@ Textures Suffixes
 |MTM|Metallic / Tint / MuscleMask?|
 |SCM|Scalp Mask|
 |RAD|Roughness (Note: I prefer to use this for specular in Blender) / AO (Note: AO Blend 0.5 Multiply looks good) / Dirt|
+
 </details>
 
 <details><summary>Stage</summary>
+
 |Suffix|Texture Info|
 |--|--|
 |C|Color (Color and Alpha)|
@@ -421,7 +433,8 @@ Textures Suffixes
 
 </details>
 
-# Set Item Position ID
+## Set Item Position ID
+
 <details><summary> SetItemPositionID Table </summary>
 
 |ID|Position|ID|Position
@@ -437,45 +450,54 @@ Textures Suffixes
 |8|Unique (acc)|18||?|
 |9|Extra 1 (ex0)|19||?|
 
+</details>
+
+<details><summary>ID Color Values </summary>
+IDs are split into 4 groups of 4 per channel.
+
+| Channel | IDs |
+|-|-|
+| Red | 01-04 |
+| Green | 05-08 |
+| Blue | 09-12 | 
+| Alpha | 13-16 |
+
+This is how hues are set based on the number of IDs being used in the channel. I’ll use the R channel as the example (IDs 01-04)
+
+| No. of IDs Used | ID 01| ID 02 | ID 03 | ID 04 |
+|-|-|-|-|-|
+| 1: | 1.0 | 0.0 | 0.0 | 0.0 |
+| 2: | 1.0 | 0.212 | 0.0 | 0.0 | 
+| 3: | 1.0 | 0.397 | 0.089 | 0.0 |
+| 4: | 1.0 | 0.521 | 0.212 | 0.05 |
 
 </details>
 
-# ID Color Values 
+<details><summary>Stage Names</summary>
 
-4 Values
-- 04: 0.050
-- 03: 0.212
-- 02: 0.521
-- 01: 1.0
+|Stage Number|Developer Name|Game Name|
+|--|--|--|
+|ST01| Arena | Arena |
+|ST02| NeoCity | Urban Square / Urban Square (Evening) / Urban Square Destroyed |
+|ST04| Colosseum | Colosseum / Storymode Colosseum|
+|ST03| IslandA | Yakushima |
+|ST05| Hangar | Rebel Hangar |
+|ST06| None | None |
+|ST07| Final Battle | Asteroid? |
+|ST08| Grassland | Storymode Stage |
+|ST09| SpiritWorld | Subconscious? |
+|ST10| Mountains| ? |
+|ST11| VolcanicBomb | ? |
+|ST12| InTheMist | ? |
+|ST13| River | Riverboat? |
+|ST14| Garden | Dojo? |
+|ST15| Penthouse | Lee Stage? |
+|ST16| Warzone | ? |
+|ST90| Beachside | Tekken Ball |
+|ST99| AssetCheck | None |
+|N/A| UI_Stage | Main Menu / Character Select / Character View / Character Customization | 
 
-3 Values
-- 03: 0.089
-- 02: 0.397
-- 01: 1.0
-
-2 Values
-- 02: .212
-- 01: 1.0
-
-1 Value
-01: 1.0
-
-# Stage Names
-
-
-    
-# Unknowns
-
-- Proper and complete hair shader
-- Proper cloth shader
-- Proper skin shader
-
-
-
-
-
-
-
+</details> 
 
 
 
