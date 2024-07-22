@@ -485,7 +485,7 @@ This is how hues are set based on the number of IDs being used in the channel. I
 |ST06| None | None |
 |ST07| Final Battle | Asteroid? |
 |ST08| Grassland | Storymode Stage |
-|ST09| SpiritWorld | Subconscious? |
+|ST09| SpiritWorld | Decent Into Subconciousness |
 |ST10| Mountains| ? |
 |ST11| VolcanicBomb | ? |
 |ST12| InTheMist | ? |
