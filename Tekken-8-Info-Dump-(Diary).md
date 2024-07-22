@@ -1,39 +1,43 @@
-# Materials (UE5)
-- M_AVT_base (Game/Lobby/Character/materials/M_AVT_base)
+## Materials (UE5) Reference Images
+
+<details><summary>M_AVT_base (Game/Lobby/Character/materials/M_AVT_base)</summary>
 Overall Setup
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/27c6cdf1-cad5-4c2f-a62d-fada20cedae9)
+</details>
 
-M_CH_skin_V3 (Dirty MI)
+<details><summary>M_CH_skin_V3 (Dirty MI)</summary>
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/02f4f630-4464-4b18-9e24-a6c16f0b781e)
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/0e4c4a1e-16c9-4085-9872-877d963554c3)
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/901e16f4-0b13-410b-86b5-fd572f93b593)
+</details>
 
-M_ENV_Base
-
+<details><summary>M_ENV_Base</summary>
 Content/Environment/Materials/M_ENV_Base
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/48067a9c-a09d-40b8-a118-b70ee75fee69)
+</details>
 
-# Materials (Blender)
+## Material Setups in Blender
 
-- _face_skin
-
+<details><summary> _face_skin</summary>
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/fd4af6a5-0678-4ff0-a676-48d68f756575)
+</details>
 
-- MTM Node Group
-
+<details><summary>MTM Node Group</summary>
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/b3f37d13-c8ab-4911-a04c-af7be137f0b6)
+</details>
 
-- RAD Node Group
-
+<details><summary>RAD Node Group</summary>
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/116b2d45-ff03-44dc-bf17-f7c66824434a)
+</details>
 
--T8 Normal Node Group
-
+<details><summary>T8 Normal Node Group</summary>
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/fa138bdc-2b6b-464c-a193-f90ed5ce251c)
+</details>
 
+## Asset Hierarchy  (Customization)
+Examples of the Json Data in some of the Assets </summary>
 
-# Asset Hierarchy  (Customization)
-
+<details><summary> Example Asset Heirarchy </summary>
 _Example: aml_bdf_miko_
 
     Customize Set
@@ -57,8 +61,10 @@ _Example: aml_bdf_miko_
             BaseCharacterItem
 
             CustomizeItem
+
+</details>
    
-## Customize_Set (CS_aml_miko)
+<details><summary>Customize_Set (CS_aml_miko)</summary>
 
     IP_aml_har_1p (Hair)
 
@@ -67,16 +73,18 @@ _Example: aml_bdf_miko_
     IP_aml_hed_miko (Head Item)
 
     IP_aml_fac (Face)
+</details>
  
-## Item_Prefab (IP_aml_bdf_miko)
+<details><summary>Item_Prefab (IP_aml_bdf_miko)</summary>
 
     BaseItem: BI_aml_bdf_miko
 
     BaseCharacterItem: BCI_aml_bdf_miko
 
     CustomizeItem: CI_aml_bdf_miko
+</details>
 
-## BaseItem (BI_aml_bdf_miko)
+<details><summary>BaseItem (BI_aml_bdf_miko)</summary>
 
     SetItemPositionId: 6
  
@@ -95,14 +103,16 @@ _Example: aml_bdf_miko_
     SourceStatic Mesh:
 
 NOTE: Only seems to include the portions being used.
+</details>
 
-## BaseCharacterItem (BCI_aml_bdf_miko)
+<details><summary>BaseCharacterItem (BCI_aml_bdf_miko)</summary>
 
     FighterId: 27
 
     NOTE: 5 of 6 use FighterId: 27 and 1 (BCI_aml_bdf_1p) uses FighterId: 32.
+</details>
 
-## Customize_Item (CI_aml_bdf_miko)
+<details><summary>Customize_Item (CI_aml_bdf_miko)</summary>
 
     DesignAssignSlotArray (Includes 99 sections for settings)
 
@@ -143,8 +153,9 @@ NOTE: Only seems to include the portions being used.
             Assign_Roughness_Max
 
             Assign_Roughness_Min
+</details>
 
-## BaseMakeItem (BMI_) Make-Up Items
+<details><summary>BaseMakeItem (BMI_) Make-Up Items</summary>
 
     Folders/Categories
 
@@ -177,8 +188,9 @@ NOTE: Only seems to include the portions being used.
             AlbedoOpValue (RGBA/Hex)
 
                 BlendAlphaMultiply
+</details>
 
-## DynamicBone (DYB_Param_AML and DYB_Param_CSV_AML)  
+<details><summary>DynamicBone (DYB_Param_AML and DYB_Param_CSV_AML)</summary>
 
     Note: Females only
 
@@ -240,12 +252,13 @@ NOTE: Only seems to include the portions being used.
         virticalRotOffset: 0.1
 
         turnBoostOffset: 0
+</details>
 
-# Asset Hierarchy  (Effects)
+## Asset Hierarchy  (Effects)
 
-_Example: ECI_grl_eff_00 (Kazuya default effect item)_
+<details><summary>Example: ECI_grl_eff_00 (Kazuya default effect item) </summary>
 
-## EffectCharacterItem (ECI_)
+EffectCharacterItem (ECI_)
 
     EffectCharacterItem
 
@@ -260,162 +273,170 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
             ObjectName: "NiagaraSystem'ns_ef_GRL_02'", (NOTE: In T7 it was PS_ for Particle System; however, Niagra is the newest UE5 system)
 
             ObjectPath: /Game/Effect/Polariswork/Character/grl/NiagaraSystem/ns_ef_GRL_02.79
+</details>
 
-## NiagraSystem (ns_)
+<details><summary>NiagraSystem (ns_)</summary>
+</details>
 
-    
+## Abbreviations
 
-# Abbreviations
+Tables of different abbreviations in the game for various assets
 
-## Char Names
+<details><summary>Prefix and Suffix</summary>
+|Prefix|Asset|Suffix|
+|--|--|--|
+|CH:|Character| |
+|SK:|Skeletal Mesh| |
+|SKT:|Skeleton| |
+|T:|Texture| |
+</details>
 
-## Categories
+<details><summary>Asset Types</summary>
+|--|--|
+|SK/Skeletal Mesh|3d mesh that is parented to a skeletal rig such as characters, special items, and other objects using rig-based animations.|
+|SM/Static Mesh|3d mesh that has no skeletal rig and is often used for simple accessories, projectiles, and stage assets. Animations are typically simple movements or shape keys if any.|
+</details>
 
-## Prefix and Suffix
+Textures Suffixes
 
-   CH: Character
-   SK: Skeletal Mesh
-   SKT: Skeleton
-   T: Texture
+<details><summary>Har/Hair</summary>
+|Suffix|Texture Info|
+|--|--|
+|ADI|Alpha / Depth / ID Map (strand)|
+|R|Root Mask|
+|SCM|Scalp Mask|
+|RMA|Roughness / Metallic / AO|
+|H|Height Map|
+</details>
 
-## Asset Types
+<details><summary>Item/Chars</summary>
+|Suffix|Texture Info|
+|--|--|
+|_C|Base Color|
+|_add_C|Color Add... I typically blend-multiply at .50 still need to study exactly why this exists.|
+|_RMA|Roughness Metallic Ambient Occlusion (no sRGB)|
+|_OBD|Opacity, (B), Dirt Mask (no sRGB)|
+|_TSE|Translucency (Emissiion Opacity), Specular, Emissive Color Mask (no sRGB)|
+|_ID|ID Color Mask (no sRGB)|
+|_N|Normal Map|
+|_AN|Normal Map (RG), AO (B Channel)|
+|_RAD|Roughness, Ambient Occlusion, Dirt|
+|_PC|Pattern Color (Color and Alpha of the pattern)|
+</details>
 
-    SK/Skeletal Mesh: 3d mesh that is parented to a skeletal rig such as characters, special items, and other objects using rig-based animations.
-    SM/Static Mesh: 3d mesh that has no skeletal rig and is often used for simple accessories, projectiles, and stage assets. Animations are typically simple movements or shape keys if any.
+<details><summary>Fac/Face</summary>
+|Suffix|Texture Info|
+|--|--|
+|C|Color|
+|R|Root|
+|N|Normal|
+|A|Alpha/Opacity|
+|ADI|Alpha / Depth / ID Map per  Strand|
+|MTM|Metallic / Tint / MuscleMask?|
+|SCM|Scalp Mask|
+|RAD|Roughness (Note: I prefer to use this for specular in Blender) / AO (Note: AO Blend 0.5 Multiply looks good) / Dirt|
+</details>
 
-## Textures
+<details><summary>Stage</summary>
+|Suffix|Texture Info|
+|--|--|
+|C|Color (Color and Alpha)|
+|N|Normal (DX BC5)|
+|U|(MRA) / Metal / Roughness / Ambient Occlusion|
+</details>
 
-    Har/Hair
+<details><summary>Material Naming Abbreviations (Credit: Information found by Salt)</summary>
 
-        ADI: Alpha / Depth / Scatter ?
-
-        R: Root Mask
-
-        SCM: Scalp Mask
-
-        RMA: Roughness / Metallic / AO
-        
-        H: Height Map
-    
-    Item/Chars
-
-        _C: Base Color
-
-        _add_C: Color Add... I typically blend-multiply at .50 still need to study exactly why this exists.
-
-        _RMA: Roughness Metallic Ambient Occlusion (no sRGB)
-
-        _OBD: Opacity, (B), Dirt Mask (no sRGB)
-
-        _TSE: Translucency (Emissiion Opacity), Specular, Emissive Color Mask (no sRGB)
-
-        _ID: ID Color Mask (no sRGB)
-
-        _N: Normal Map
-
-        _AN: Normal Map (RG), AO (B Channel)
-
-        _RAD: Roughness, Ambient Occlusion, Dirt
-
-        _PC: Pattern Color (Color and Alpha of the pattern)
-    
-    Fac/Face
-
-        C: Color
-
-        R: Root
-
-        N: Normal
-
-        A: Alpha/Opacity
-
-        ADI: Alpha / Depth / Scatter ?
-
-        MTM: Metallic / Tint / MuscleMask ?
-
-        SCM: Scalp Mask
-
-        RAD: Roughness (Note: I prefer to use this for specular in Blender) / AO (Note: AO Blend 0.5 Multiply looks good) / Dirt 
-
-    Stage
-
-        C: Color (Color and Alpha)
-
-        N: Normal (DX BC5)
-
-        U: (MRA) / Metal / Roughness / Ambient Occlusion
-
-
-
-# Material Naming Abbreviations (Credit: Information found by Salt)
-
-<details><summary>Item Material Instance Prefix/Suffix</summary>
-
-        _AN = Anisotropy shading model
-        _SS = Subsurface shading model
-        _cube = Use CubeMap
-        _EA = Use Emissive Animation
-        _FRN = Use Fresnel
-        _layered = Use Substrate
-        _STC = Use Iridescent
-        _IRM = Use Iridescent, Use 3D Iridescent
-        _IRU = Use Iridescent, Use 3D Iridescent, 2D/3D Switch
-        _mask = Masked blend mode
-        _maskD = Masked blend mode, Use Dither Mask
-        _maskDT = Masked blend mode, Use Dither Mask, TwoSided
-        _maskDTS = Masked blend mode, Use Dither Mask, TwoSided, Use TwoSidedSign (flips normalmap on backface)
-        _maskT = Masked blend mode, TwoSided
-        _maskTS = Masked blend mode, TwoSided, Use TwoSidedSign (flips normalmap on backface)
-        _T = TwoSided
-        _LT = Disable BaseNormal_B, Disable RMA_B
-        _trans = Translucent blend mode, Use CubeMap
-        _transT = Translucent blend mode, Use CubeMap, TwoSided
-        _UVA = Use UV Animation
+|Suffix|Texture Info|
+|--|--|
+|_AN | Anisotropy shading model
+|_SS | Subsurface shading model
+|_cube | Use CubeMap|
+|_EA | Use Emissive Animation|
+|_FRN | Use Fresnel|
+|_layered | Use Substrate|
+|_STC | Use Iridescent|
+|_IRM | Use Iridescent, Use 3D Iridescent|
+|_IRU | Use Iridescent, Use 3D Iridescent, 2D/3D Switch|
+|_mask | Masked blend mode|
+|_maskD | Masked blend mode, Use Dither Mask|
+|_maskDT | Masked blend mode, Use Dither Mask, TwoSided|
+|_maskDTS | Masked blend mode, Use Dither Mask, TwoSided, Use TwoSidedSign (flips normalmap on backface)|
+|_maskT | Masked blend mode, TwoSided|
+|_maskTS | Masked blend mode, TwoSided, Use TwoSidedSign (flips normalmap on backface)|
+|_T | TwoSided|
+|_LT | Disable BaseNormal_B, Disable RMA_B|
+|_trans | Translucent blend mode, Use CubeMap|
+|_transT | Translucent blend mode, Use CubeMap, TwoSided|
+|_UVA | Use UV Animation|
 
 </details>
 
-# Character Names and IDs
+## Character Names and IDs
+
 <details><summary> Character Abbreviation Table </summary>
 
-| Character Name | Abbreviation |
-|--|--|
-| Alisa | mnt | 
-| Angel Jin | xxa | 
-| Asuka | der | 
-| Azazael | got | 
-| Azucena | cat |
-| Bryan | cht  | 
-| Claudio | ctr | 
-| Common Female | cf0 | 
-| Common Male | cm0 | 
-| Dragunov | kmd | 
-| Dummy | dek |
-| Devil Jin | swl | 
+| Character Name | Abbreviation | Character ID |
+|--|--|--|
+| Alisa | mnt | 18 |
+| Angel Jin | xxa | 117 |
+| Asuka | der | 11 |
+| Azazael | got | 32 |
+| Azucena | cat | 29 |
+| Bryan | cht  | 7 |
+| Claudio | ctr | 19 |
+| Common Female | cf0 | 0 |
+| Common Male | cm0 | 0 |
+| Dragunov | kmd | 15 |
+| Dummy | dek | 116 |
+| Devil Jin | swl | ? |
 | Devil Kazuya | xxb |
 | Devil Reina | x28 |  
-| Eddy | dog | 
-| Feng | klw | 
-| Hwoarang | snk | 
-| Jack 8 | ccn |
-| Jin | ant |
-| Kazuya | grl |
-| King | pgn | 
-| Kuma | rbt | 
-| Lars | lzd | 
-| Law | pig | 
-| Lee | wlf | 
-| Leo | ghp |
-| Leroy | jly | 
-| Lili | hms | 
-| Ling | rat | 
-| Nina | kal | 
-| Paul | grf | 
-| Panda | ttr |
-| Reina | zbr | 
-| Shaheen | hrs | 
-| Steve | bsn |
-| Yoshimitsu | cml |
-| Zafina | crw | 
+| Eddy | dog | ? |
+| Feng | klw | ? |
+| Hwoarang | snk | ? |
+| Jack 8 | ccn | 10 |
+| Jin | ant | 6 |
+| Jun | aml | 32 |
+| Kazuya | grl |? |
+| King | pgn | ? |
+| Kuma | rbt | ? |
+| Lars | lzd |? |
+| Law | pig |? |
+| Lee | wlf | ? |
+| Leo | ghp | ? |
+| Leroy | jly | ? |
+| Lili | hms | ? |
+| Lidia | ? | ? |
+| Ling | rat | ? |
+| Nina | kal | ? |
+| Paul | grf | ? |
+| Panda | ttr | ? |
+| Raven | bbn | 31 |
+| Reina | zbr |? |
+| Shaheen | hrs | ? |
+| Steve | bsn | 9 |
+| Yoshimitsu | cml |? |
+| Zafina | crw |? |
+
+</details>
+
+# Set Item Position ID
+<details><summary> SetItemPositionID Table </summary>
+
+|ID|Position|ID|Position
+|--|--|--|--|
+|0|Head (hed)|10|Extra 2 (ex1)|?|
+|1|Hair (har)|11||?|
+|2|Face (fac)|12||?|
+|3|Full Head (hef)|13||?|
+|4|Glasses (gla)|14|Upper Body (bdu)|?|
+|5|Facial Hair (fah)|15|Lower Body (btm)|?|
+|6|Full Body (bdf)|16|Shoes (sho)|?|
+|7|?|17||?|
+|8|Unique (acc)|18||?|
+|9|Extra 1 (ex0)|19||?|
+
 
 </details>
 
