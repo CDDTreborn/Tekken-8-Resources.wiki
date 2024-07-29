@@ -415,7 +415,7 @@ Tables of different abbreviations in the game for various assets
 | Kuma | rbt | ? |
 | Lars | lzd |? |
 | Law | pig |? |
-| Lee | wlf | ? |
+| Lee | wlf | 22 |
 | Leo | ghp | ? |
 | Leroy | jly | ? |
 | Lili | hms | ? |
