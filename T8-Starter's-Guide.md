@@ -1,6 +1,7 @@
 This guide aims to get you started with modding T8 and setting up any necessary software.
 
 # Install Custom UE5
+Alternate Link (Courtesy of Stoner backup of Misberave): https://drive.google.com/drive/folders/1TUmRc7qTq1xTUkGcWnPz6-2KuA4RTPOf
 Pre-compiled version: [Part 1](https://mega.nz/file/YiEUnK6S#hV7SmvrWHnuM34Dx5Qmqc0kAaxrWCBfULOMOYpEE2DM)
 [Part 2](https://mega.nz/file/p6dHnRAB#zKuRJptHd0L8fUrYH41j62RwjT-QMgkQz3sDhdwF2yM)
 
