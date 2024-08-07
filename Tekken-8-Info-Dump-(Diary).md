@@ -418,18 +418,18 @@ Tables of different abbreviations in the game for various assets
 | Lee | wlf | 22 |
 | Leo | ghp | ? |
 | Leroy | jly | ? |
-| Lili | hms | ? |
-| Lidia | ? | ? |
+| Lili | hms | 14 |
+| Lidia | cbr | 38 |
 | Ling | rat | 5 |
-| Nina | kal | ? |
+| Nina | kal | 21 |
 | Paul | grf | ? |
 | Panda | ttr | ? |
 | Raven | bbn | 31 |
-| Reina | zbr |? |
+| Reina | zbr | 28 |
 | Shaheen | hrs | ? |
 | Steve | bsn | 9 |
 | Yoshimitsu | cml |? |
-| Zafina | crw |? |
+| Zafina | crw |25 |
 
 </details>
 
