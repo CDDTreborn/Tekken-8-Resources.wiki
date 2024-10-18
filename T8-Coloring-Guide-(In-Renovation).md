@@ -53,7 +53,7 @@ A simple texture with 3 areas to color. One area is the main part of a shirt, on
 
 So we would likely use RGB and not A. Each channel is only using 1 mask so, per the chart, each mask value will be 1.0. Nothing is overlapping so it doesn't matter what area is masked in any particular channel. Pretty simple.
 
-Example B
+**Example B**
 
 You have a dress with a fancy pattern design that you want overtop of it. There's a trim for the dress and the buttons for the dress you want colored are baked into the base texture. In total you want to use 4 masks. You don't know how to make a proper alpha channel and aren't willing to try at this time.
 
