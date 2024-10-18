@@ -47,8 +47,16 @@ ID Maps are the texture image we create and import into UE. To make a texture ma
 - based on the amount of masks per channel, what value will each mask need to be
  
 
+**Example A:**
 
+A simple texture with 3 areas to color. One area is the main part of a shirt, one area is a tie, and one is some buttons. None of the areas currently overlap and you want to be as simple as possible with the mask so only 1 color per channel.
 
+So we would likely use RGB and not A. Each channel is only using 1 mask so, per the chart, each mask value will be 1.0. Nothing is overlapping so it doesn't matter what area is masked in any particular channel. Pretty simple.
 
+Example B
 
-want to color 
+You have a dress with a fancy pattern design that you want overtop of it. There's a trim for the dress and the buttons for the dress you want colored are baked into the base texture. In total you want to use 4 masks. You don't know how to make a proper alpha channel and aren't willing to try at this time.
+
+So we have 4 mask and two overlapping situations: pattern over design and buttons overtop of everything. We aren't going to use the alpha so we will need to have at least two masks in one of the remaining RGB channels. In this case we'd put the base mask for the dress in the R channel. We'd put the pattern mask in the green channel so that it's overtop of the dress mask, and then we'd use the B channel for the buttons and the trim since both need to overlap the base and/or the trim. The buttons are not on a seperate uv space but they are far removed from the trim so they won't need to overlap in the mask. The R and G masks will both be 1.0 and the B masks will be 0.212 and 1.00 respectively. 
+
+Of course you can always just use trial and error but I'd suggest learning this process early to make your life easier down the line. 
