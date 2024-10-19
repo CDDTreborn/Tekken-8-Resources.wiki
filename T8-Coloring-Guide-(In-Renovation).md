@@ -85,3 +85,36 @@ In the bottom left window, there are a bunch of things going on. The group of im
 </details>
 
 </details>
+
+<details><summary>How do IDs work with Material Instances (MI) in UE and what is the SplitNumberPerChannel?</summary>
+
+ID Maps are loaded into a material instance the same as other maps. If we did things correctly the ID Map portions should be 95-100% complete. If you are not using the alpha channel but couldn't figure out how to blank out the channel you can use the Texture editor in UE.
+
+<details><summary>How to set Alpha to 0 in UE</summary>
+
+forthcoming...
+
+</details>
+
+Now we need to set the SplitNumberPerChannel parameter. This is a vector parameter which means it is made up of 4 parts which is often used for colors (e.g. RGBA) but can also be used to store data. Tekken 8 uses this property to identify and tell the game what values to isolate from the ID Map color channels and set to the appropriate ID numbers. If this parameter is not aligned with what you are using in your ID mask then it's very likely your colors will be messed up or not even work at all.
+
+Insert Image of SplitNumberParameter
+
+If we take the information from Example A which had 1 mask in each of the RGB channels and none in the A channel the split number parameter would read:
+
+|Channel|Value|
+|--|--|
+|R|1|
+|G|1|
+|B|1|
+|A|0|
+
+I prefer to write this in this format RGBA 1110 and will refer to it like this for the rest of this document.
+
+If we look at example B we had 1 mask in each of the R and G channels with 2 in the B channel and none in the alpha. The SplitNumber would be RGBA 1120.
+
+I have an emulated master material with preset_materials you can reference and view in the editor if you want to use them: [Emulated Materials](https://github.com/CDDTreborn/Tekken-8-Resources/raw/refs/heads/main/Materials_v3.7z)
+
+That's pretty much all you need to do with regard to the material instances. Just know that as far as I know, only the MI that are used for the main characters, their items, and the avatars are colorable. I also haven't done a lot of extensive research on the avatar materials yet so I recommend sticking with the main character materials. Additionally, we cannot use character materials with cloth physics.
+
+</details>
