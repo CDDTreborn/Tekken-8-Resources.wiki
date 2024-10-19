@@ -53,10 +53,24 @@ A simple texture with 3 areas to color. One area is the main part of a shirt, on
 
 So we would likely use RGB and not A. Each channel is only using 1 mask so, per the chart, each mask value will be 1.0. Nothing is overlapping so it doesn't matter what area is masked in any particular channel. Pretty simple.
 
+<details><summary>Image with additional detail </Summary>
+
+This is a screenshot from Blender. The mesh (right window) is a simple shirt with a tie. The four images in the upper left show 3 separate masks and a blank mask. The bottom left is a blender material shader with each image acting as a mask fed thru a mix color node to ensure its full white (1.0) and then each mask is added to a channel in the mix color node that combines them into one and is visible on the shirt mesh.
+
+![image](https://github.com/user-attachments/assets/084dbf4f-825b-4cf3-9eb2-37efca3d27b7)
+
+</detail>
+
 **Example B**
 
 You have a dress with a fancy pattern design that you want overtop of it. There's a trim for the dress and the buttons for the dress you want colored are baked into the base texture. In total you want to use 4 masks. You don't know how to make a proper alpha channel and aren't willing to try at this time.
 
 So we have 4 mask and two overlapping situations: pattern over design and buttons overtop of everything. We aren't going to use the alpha so we will need to have at least two masks in one of the remaining RGB channels. In this case we'd put the base mask for the dress in the R channel. We'd put the pattern mask in the green channel so that it's overtop of the dress mask, and then we'd use the B channel for the buttons and the trim since both need to overlap the base and/or the trim. The buttons are not on a seperate uv space but they are far removed from the trim so they won't need to overlap in the mask. The R and G masks will both be 1.0 and the B masks will be 0.212 and 1.00 respectively. 
 
-Of course you can always just use trial and error but I'd suggest learning this process early to make your life easier down the line. 
+<details><summary>Image with additional detail </Summary>
+
+In the bottom left window, there are a bunch of things going on. The group of image nodes to the far left shows the Dress pattern in the R channel, the Stripes in the G channel, and the Buttons and Trim in the B channel. The B channel has the buttons masked section set to a value of 0.212 and the trim parts to 1.0. Next to that setup is the Blender version of the math and how the game handles masks like this. The channels of the texture are split and the R channel is applied, followed by the green channel, and then the blue channel with the alpha being last. The Blue channel has more than one shade of grey in it so some fun math is required to separate the colors back into separate masks. The game then applies whatever custom colors we want using those masks. This is shown in the right window with the customized mesh on the left and the combined RGBA ID mask on the right. 
+
+![image](https://github.com/user-attachments/assets/d7af511d-e681-4a72-8ace-2b7579440ceb)
+
+</detail>
