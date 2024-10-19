@@ -122,9 +122,41 @@ That's pretty much all you need to do with regard to the material instances. Jus
 
 </details>
 
-Looking at the parts of the CI...
+<details><summary>What is a CI?</summary>
+The CI is a Customization Item Asset used in the game to override parts of a material instance so that the player can customize their character or item. 
+You can use Fmodel to look up the CI for an item: Content / Character / Item / Customize_Item / (char abbreviation) / (slot category) / CI_. These items allow you to swap out an existing material that is assigned to a mesh, set default coloring options for the item, change some of the material parameters like roughness or metallic and turn on or off IDs. In the community there are two ways of approaching this item...create a custom one yourself or using peek's python scripts to import a game one then edit that. I only know how to make custom ones.
 
-CI - MaterialAssignPerArray...
+</details>
+
+<details><summary>How to set up the CI</summary>
+
+A CI is primarily two parts: AssignPerMaterialArray (Material Assign) and the DesignAssignSlotArray (Slot Assign)
+
+<details><summary>Screenshot</summary>
+
+![image](https://github.com/user-attachments/assets/7b7e8f1c-1431-4300-9796-719119550473)
+
+</details>
+
+When you make a custom CI, you will notice that there are "+" next to each array and nothing under them. Since the purpose of this asset is to override existing stuff, it makes sense that it will do nothing if you don't give it anything to override, and the slot will become uncolorable. This is helpful when making non-colorable mods; in Tekken 7, if we did this, the user could still try to color the mod and cause the game to crash.  
+
+Before I go into detail, I will go through the process of what happens in this asset.
+
+BLUF: The Assign per Material section provides an index/array for you to set the material to be colored or override an existing material. Within this index is a DesignAssignArray that allows you to set the color and other parameters per ID, decide which IDs will be colorable, and assign them to a color slot. It is important to note that IDs go from 1-16 but indexes go from 0-15. Repeat this process for every material you want to be included in your CI except for references to in-game skin material instances.
+
+
+But we're here to override so let's start with the Assign Per Material Array.
+
+Press the "+" to create a new index. 
+<details><summary>Screenshot: Assign Per Material Array </summary>
+
+![image](https://github.com/user-attachments/assets/d793a54b-bb97-44f5-80a2-15a177102b21)
+
+</details>
+
+Once that's open and set then it's time to start setting up the index.
+
+
 
 CI - DesignAssignArray...
 
