@@ -3,15 +3,17 @@
 
 If that didn't explain everything you need to know then keep reading.
 
-**What is a mask?**
+<details><summary>What is a mask?</summary>
 
 A mask is as simple as it sounds. It covers or masks something. In texturing we use black and white masks to show what areas are being covered; Black is not covered at all, white is fully covered, and anything in between is varying degrees of opacity. In textures we can use this to isolate specific areas of the texture so we can put whatever we want there without affecting the rest of the texture. In Tekken 8 we get to use up to 16 masks total per texture compared to the 4 we could use in Tekken 7 which can significantly decrease the amount materials needed to get the same or better results. It does this, by utilizing channel packing and giving the devs up to 4 masks per color channel.
+</details>
 
-**What is a channel?**
+<details><summary>What is a channel?</summary>
 
 Every texture is made up of 4 channels: Red, Green, Blue, and Alpha. These channels are just pixels with values between 0.0 (black) and 1.0 (white). When these channels are combined we get colored images with or without transparency. If a texture does not have transparency then the alpha channel is default to full white (1.0) even if you can't select it.
+</details>
 
-**How do masks and channels work together?**
+<details><summary>How do masks and channels work together?</summary>
 
 This is where things get a little tricky but once you understand the concept it should get easier again. In Tekken 8, we get to use up to 4 different masks per channel. The game differentiates the masks in the channel by their particular values. A person using this technique for themselves can in theory pack even more masks into a channel by establishing more values but that's not us...we're modders; which means we have to stay within the game's structure and design for now. Here's how it works mathematically.
 
@@ -26,7 +28,9 @@ Since we are modders we need to use the values the devs set in order for us to u
 | 3 | 0.89 | 0.397 | 1.00 |
 | 4 | 0.05 | 0.212 | 0.521 | 1.00 |
 
-**What are IDs?**
+</details>
+
+<details><summary>What are IDs?</summary>
 
 IDs are the way the game devs refer to utilize the masks. As stated before, we have up to 16 potential masks and so we have 16 IDs. I didn't say potential, because IDs are finite and exist whether we use them or not. IDs start at ID01 all the way to ID16. Each channel is given a specific set of IDs to use. 
 
@@ -37,7 +41,9 @@ IDs are the way the game devs refer to utilize the masks. As stated before, we h
 |Blue|09-12|
 |Alpha|13-16|
 
-**What are ID_Maps?**
+</details>
+
+<details><summary>What are ID Maps?</summary>
 
 ID Maps are the texture image we create and import into UE. To make a texture map you need to use the information above to determine a few things: 
 
@@ -45,9 +51,10 @@ ID Maps are the texture image we create and import into UE. To make a texture ma
 - do you need/want any of the masked areas to overlap
 - what channels do you want to use for each mask
 - based on the amount of masks per channel, what value will each mask need to be
- 
 
-**Example A:**
+</details>
+
+<details><summary>ID Map Example A</summary>
 
 A simple texture with 3 areas to color. One area is the main part of a shirt, one area is a tie, and one is some buttons. None of the areas currently overlap and you want to be as simple as possible with the mask so only 1 color per channel.
 
@@ -61,7 +68,9 @@ This is a screenshot from Blender. The mesh (right window) is a simple shirt wit
 
 </details>
 
-**Example B**
+</details>
+
+<details><summary>ID Map Example B</summary>
 
 You have a dress with a fancy pattern design that you want overtop of it. There's a trim for the dress and the buttons for the dress you want colored are baked into the base texture. In total you want to use 4 masks. You don't know how to make a proper alpha channel and aren't willing to try at this time.
 
@@ -72,5 +81,7 @@ So we have 4 mask and two overlapping situations: pattern over design and button
 In the bottom left window, there are a bunch of things going on. The group of image nodes to the far left shows the Dress pattern in the R channel, the Stripes in the G channel, and the Buttons and Trim in the B channel. The B channel has the buttons masked section set to a value of 0.212 and the trim parts to 1.0. Next to that setup is the Blender version of the math and how the game handles masks like this. The channels of the texture are split and the R channel is applied, followed by the green channel, and then the blue channel with the alpha being last. The Blue channel has more than one shade of grey in it so some fun math is required to separate the colors back into separate masks. The game then applies whatever custom colors we want using those masks. This is shown in the right window with the customized mesh on the left and the combined RGBA ID mask on the right. 
 
 ![image](https://github.com/user-attachments/assets/d7af511d-e681-4a72-8ace-2b7579440ceb)
+
+</details>
 
 </details>
