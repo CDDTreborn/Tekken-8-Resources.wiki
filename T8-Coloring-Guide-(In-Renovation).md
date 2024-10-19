@@ -59,7 +59,7 @@ This is a screenshot from Blender. The mesh (right window) is a simple shirt wit
 
 ![image](https://github.com/user-attachments/assets/084dbf4f-825b-4cf3-9eb2-37efca3d27b7)
 
-</detail>
+</details>
 
 **Example B**
 
@@ -73,4 +73,4 @@ In the bottom left window, there are a bunch of things going on. The group of im
 
 ![image](https://github.com/user-attachments/assets/d7af511d-e681-4a72-8ace-2b7579440ceb)
 
-</detail>
+</details>
