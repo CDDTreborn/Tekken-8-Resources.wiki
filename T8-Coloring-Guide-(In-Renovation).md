@@ -205,11 +205,9 @@ I've also decided that the G channel won't be colorable by the user for either M
 
 ![image](https://github.com/user-attachments/assets/c38bf0ad-c90b-4b44-a0e5-b5b80b88ac04)
 
-
 2. Click on the "+" next to AssignPerMaterialArray to create a new index. Expand the index tab. Set the Material Assign Preview to your first MI (MI_Example_A) and make sure the Is Edit User All box is checked.
 
 ![image](https://github.com/user-attachments/assets/588aa5ca-dae1-4337-8854-9d50ac678363)
-
 
 3. Check the "+" next to DesignAssignArray to create 16 Indexes (0-15)
 
@@ -219,9 +217,18 @@ I've also decided that the G channel won't be colorable by the user for either M
 
 ![image](https://github.com/user-attachments/assets/6e788661-224d-455a-80c4-bb5e24b04f1c)
 
-5. Since we will not be using the G channel as colorable you still set it up exactly the same however make sure the Slot Number is set to -1 and the Is Edit User is not checked. 
+5. The next ID is ID05 so we will expand Index 4. This ID will not be colorable but we still set it up exactly the same however make sure the Slot Number is set to -1 and the Is Edit User is not checked. 
 
 ![image](https://github.com/user-attachments/assets/886175e9-7ee1-49a7-9989-7ab26f9a816e)
 
+6. Repeat Step 4. for all IDs that will be colorable and Step 5. if coloring them with ID but not letting the user color them. Be sure to keep track of the slot numbers and remember that the index is always 1 less than the ID number.
 
+7. With MI_Example_A complete you can move on to MI_Example_B starting at Step 2. It's important to remember what your last slot number was so that you continue the order for the new MI.
  
+![image](https://github.com/user-attachments/assets/7294ab05-3335-48a1-a33d-86d22c14ffd9)
+
+8. Once you have completed setting up all the MI in the AssignPerMaterialArray collapse all of the open tabs and hit the "+" next to the DesignAssignSlotArray to make some new indexes. You will need to make as many indexes as you have colorable items. In this case, we have 2 colorable IDs in MI_Example_A and 3 in MI_Example_B so we will need 5 indexes in total (0-4).
+
+![image](https://github.com/user-attachments/assets/ae4c78f4-049b-4040-9317-468c0d3e6965)
+
+
