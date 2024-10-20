@@ -251,9 +251,9 @@ Here are some settings that I and others have found that can help to make implem
 
 1. Texture Setup
 
-- Verify that your ID_Map has an alpha channel. If you can't click on the A then it does not have an alpha channel.
+- Verify that your ID_Map has an alpha channel. If you can't click on the A then it does not have an alpha channel. You can use the method I provided earlier to set your alpha to 0; however, IMO it's best if imported with an Alpha detected. In the screenshot I used, you can see the alpha channel exists but the Source Alpha Detected says False.
 
-![image](https://github.com/user-attachments/assets/7a70df20-a558-4331-802c-cdaa3cb9364c)
+![image](https://github.com/user-attachments/assets/095ac0c9-381e-496f-ad5f-bec670809b8c)
 
 - In the details section make sure MipGenSettings is set to NoMipMaps, Texture Group is set to Vehicle, Compression Settings are set to Vector Displacement Map, and sRGB is turned off.
 
