@@ -187,6 +187,8 @@ To help make sure things run smoothly I will often draw u a table that I can ref
 
 MI: MI_Example A
 RGBA 1110
+MI: MI_Example B
+RGBA 1120
 I've also decided that the G channel won't be colorable by the user for either MI.
 
 |MI|ID|Color|APMA Index|Slot|DASA Index|
@@ -199,3 +201,27 @@ I've also decided that the G channel won't be colorable by the user for either M
 |""|09| 485b3e |8|3|3|
 |""|10| 721C59 |9|4|4|
 
+1. Create the CI by right-clicking and choosing Polaris Customize Item
+
+![image](https://github.com/user-attachments/assets/c38bf0ad-c90b-4b44-a0e5-b5b80b88ac04)
+
+
+2. Click on the "+" next to AssignPerMaterialArray to create a new index. Expand the index tab. Set the Material Assign Preview to your first MI (MI_Example_A) and make sure the Is Edit User All box is checked.
+
+![image](https://github.com/user-attachments/assets/588aa5ca-dae1-4337-8854-9d50ac678363)
+
+
+3. Check the "+" next to DesignAssignArray to create 16 Indexes (0-15)
+
+![image](https://github.com/user-attachments/assets/c7adb22a-66a4-4437-a9ba-984b7b388ed3)
+
+4. Since we will be using ID01 we will expand 0. Then expand the DesignAssignColor section. Set your color in the Assing Color section. At the bottom of this index check the box next to Is Edit User and Is Enable ID. Since this will be the first slot make sure it says 0 and the Scalp Mask Index is set to -1. 
+
+![image](https://github.com/user-attachments/assets/6e788661-224d-455a-80c4-bb5e24b04f1c)
+
+5. Since we will not be using the G channel as colorable you still set it up exactly the same however make sure the Slot Number is set to -1 and the Is Edit User is not checked. 
+
+![image](https://github.com/user-attachments/assets/886175e9-7ee1-49a7-9989-7ab26f9a816e)
+
+
+ 
