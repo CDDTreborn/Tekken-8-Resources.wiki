@@ -181,7 +181,21 @@ BLUF: The Assign per Material section provides an index/array for you to set the
 
 If all that makes sense then you should be good to go but if you want more information, keep reading. I'm going to demo creating the CI for each of the examples.
 
-Example A CI:
+Example using both the Examples as individual MI.
 
+To help make sure things run smoothly I will often draw u a table that I can reference throughout the process.
 
+MI: MI_Example A
+RGBA 1110
+I've also decided that the G channel won't be colorable by the user for either MI.
+
+|MI|ID|Color|APMA Index|Slot|DASA Index|
+|--|--|--|--|--|--|
+|MI_Example A|01| cd476a  |0|0|0|
+|""|05| E91F52 |4|-1|n/a|
+|""|09| 7E0000 |8|1|1|
+|MI_Example B|01| FCE500 |0|2|2|
+|""|05| 2F5EBD |4|-1|n/a|
+|""|09| 485b3e |8|3|3|
+|""|10| 721C59 |9|4|4|
 
