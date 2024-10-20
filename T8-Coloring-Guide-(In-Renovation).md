@@ -231,4 +231,37 @@ I've also decided that the G channel won't be colorable by the user for either M
 
 ![image](https://github.com/user-attachments/assets/ae4c78f4-049b-4040-9317-468c0d3e6965)
 
+9. Setting up the Design Assign Slot Array is almost the same as the Assign Per Material Array with a few small differences. Expand the Index you want to edit (in this case Index 0), and make sure the Is Edit User and Is Slot box is checked. The Slot Number and Scalp Mask Index will be -0 for all indexes in this section.
+
+![image](https://github.com/user-attachments/assets/eb2dadad-3c4d-4b7f-8fc1-62153ccb3360)
+
+10. Repeat this step for each ID you set to a slot number. Depending on how many MI and slots you intend to use, this is where having a notepad on the side is a good idea for organization.
+
+11. Once all of these are complete there is one last bit of clean-up required. I have found that I get much more reliable results when I ensure the unused indexes are setup as well. Don't worry, the setup is very minimal. We need to ensure every Scalp Mask Index for every index used in either array is set to -1. We also need to make sure that every for every index in the Assign Per Material Slot Array that is not being used has the Slot Number set to -1. Thankfully, UE5 has a pretty good search function so you can type "scalp" at the top and all of the Scalp Mask fields are shown. You can do the same thing with Slot Number by simply typing "Slot Number". 
+
+![image](https://github.com/user-attachments/assets/e634663c-edde-464e-a68b-49176235feeb)
+
+12. That's pretty much it. Keep in mind that it is very easy to skip over steps or get index and ID numbers confused whenever starting out so be sure to double-check what's going on if you run into an error. This guide is also for a fully custom CI. If you choose to work with an imported CI, you may need to try and stay within the setup the devs have established. I don't use that method but many others do and yo can ask for assistance in the ModdingZaibatsu discord.
+
+</details>
+
+<details><summary>Texture and Mesh Prep</summary>
+
+Here are some settings that I and others have found that can help to make implementation of the ID system in the game a bit cleaner and more reliable.
+
+1. Texture Setup
+
+- Verify that your ID_Map has an alpha channel. If you can't click on the A then it does not have an alpha channel.
+
+![image](https://github.com/user-attachments/assets/7a70df20-a558-4331-802c-cdaa3cb9364c)
+
+- In the details section make sure MipGenSettings is set to NoMipMaps, Texture Group is set to Vehicle, Compression Settings are set to Vector Displacement Map, and sRGB is turned off.
+
+![image](https://github.com/user-attachments/assets/ba2db17f-e5de-4115-93a6-53b151446530)
+
+- In your Mesh, search for "Precision" in the Asset Details search bar and make sure Use Full Precision UVs is turned on. 
+
+![image](https://github.com/user-attachments/assets/54070a66-ae37-4c9f-b772-7d14c387e8bc)
+
+</details>
 
