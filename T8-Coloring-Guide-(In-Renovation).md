@@ -1,16 +1,17 @@
+To try and help readability, I've sectioned off the guide so users can expand or collapse the areas to read at their discretion.
 
-**BLUF:** Tekken 8 uses an ID system to establish up to 16 specific areas of control per material instance to apply color or other specific details through a set of material functions in unreal engine. This ID system is the foundation of the coloring system within the game and has allowed the devs to significantly increase the quality and control of the materials used.
+**BLUF:** Tekken 8 uses an ID system to establish up to 16 specific areas of control per material instance to apply color or other specific details through a set of material functions in Unreal Engine. This ID system is the foundation of the coloring system within the game and has allowed the devs to significantly increase the quality and control of the materials used.
 
 If that didn't explain everything you need to know then keep reading.
 
 <details><summary>What is a mask?</summary>
 
-A mask is as simple as it sounds. It covers or masks something. In texturing we use black and white masks to show what areas are being covered; Black is not covered at all, white is fully covered, and anything in between is varying degrees of opacity. In textures we can use this to isolate specific areas of the texture so we can put whatever we want there without affecting the rest of the texture. In Tekken 8 we get to use up to 16 masks total per texture compared to the 4 we could use in Tekken 7 which can significantly decrease the amount materials needed to get the same or better results. It does this, by utilizing channel packing and giving the devs up to 4 masks per color channel.
+A mask is as simple as it sounds. It covers or masks something. In texturing we use black and white masks to show what areas are being covered; Black is not covered at all, white is fully covered, and anything in between has varying degrees of opacity. In textures, we can use this to isolate specific areas of the texture so we can put whatever we want there without affecting the rest of the texture. In Tekken 8 we get to use up to 16 masks total per texture compared to the 4 we could use in Tekken 7 which can significantly decrease the amount of materials needed to get the same or better results. It does this, by utilizing channel packing and giving the devs up to 4 masks per color channel.
 </details>
 
 <details><summary>What is a channel?</summary>
 
-Every texture is made up of 4 channels: Red, Green, Blue, and Alpha. These channels are just pixels with values between 0.0 (black) and 1.0 (white). When these channels are combined we get colored images with or without transparency. If a texture does not have transparency then the alpha channel is default to full white (1.0) even if you can't select it.
+Every texture is made up of 4 channels: Red, Green, Blue, and Alpha. These channels are just pixels with values between 0.0 (black) and 1.0 (white). When these channels are combined we get colored images with or without transparency. If a texture does not have transparency then the alpha channel defaults to full white (1.0) even if you can't select it.
 </details>
 
 <details><summary>How do masks and channels work together?</summary>
@@ -19,7 +20,7 @@ This is where things get a little tricky but once you understand the concept it 
 
 If a user wanted to use a single mask in a channel they would set the mask to have a value of 1.00. Easy.
 If the user wants to use four masks in the channel they would need to establish 4 different values per each mask.
-Since we are modders we need to use the values the devs set in order for us to use the devs system for coloring. I've gone thru many textures in the game and after all of my research if figured out what the values are depending on how many masks will be used in a channel. The chart below is showing what values are depending on how many masks per CHANNEL..not in total.
+Since we are modders we need to use the values the devs set for us to use the devs system for coloring. I've gone thru many textures in the game and after all of my research if figured out what the values are depending on how many masks will be used in a channel. The chart below shows what values are depending on how many masks per CHANNEL..not in total.
 
 | No. of Masks | 1 | 2 | 3 | 4|
 |--|--|--|--|--|
@@ -32,7 +33,7 @@ Since we are modders we need to use the values the devs set in order for us to u
 
 <details><summary>What are IDs?</summary>
 
-IDs are the way the game devs refer to utilize the masks. As stated before, we have up to 16 potential masks and so we have 16 IDs. I didn't say potential, because IDs are finite and exist whether we use them or not. IDs start at ID01 all the way to ID16. Each channel is given a specific set of IDs to use. 
+IDs are the way the game devs refer to utilize the masks. As stated before, we have up to 16 potential masks and so we have 16 IDs. I didn't say potential, because IDs are finite and exist whether we use them or not. IDs start at ID01 and go all the way to ID16. Each channel is given a specific set of IDs to use. 
 
 |Channel|IDs|
 |--|--|
@@ -45,14 +46,12 @@ IDs are the way the game devs refer to utilize the masks. As stated before, we h
 
 <details><summary>What are ID Maps?</summary>
 
-ID Maps are the texture image we create and import into UE. To make a texture map you need to use the information above to determine a few things: 
+ID Maps are the texture images we create and import into UE. To make a texture map you need to use the information above to determine a few things: 
 
 - how many areas do you want to color with that material
 - do you need/want any of the masked areas to overlap
 - what channels do you want to use for each mask
-- based on the amount of masks per channel, what value will each mask need to be
-
-</details>
+- based on the number of masks per channel, what value will each mask need to be
 
 <details><summary>ID Map Example A</summary>
 
@@ -72,9 +71,9 @@ This is a screenshot from Blender. The mesh (right window) is a simple shirt wit
 
 <details><summary>ID Map Example B</summary>
 
-You have a dress with a fancy pattern design that you want overtop of it. There's a trim for the dress and the buttons for the dress you want colored are baked into the base texture. In total you want to use 4 masks. You don't know how to make a proper alpha channel and aren't willing to try at this time.
+You have a dress with a fancy pattern design that you want overtop of it. There's a trim for the dress and the buttons for the dress you want colored are baked into the base texture. In total, you want to use 4 masks. You don't know how to make a proper alpha channel and aren't willing to try at this time.
 
-So we have 4 mask and two overlapping situations: pattern over design and buttons overtop of everything. We aren't going to use the alpha so we will need to have at least two masks in one of the remaining RGB channels. In this case we'd put the base mask for the dress in the R channel. We'd put the pattern mask in the green channel so that it's overtop of the dress mask, and then we'd use the B channel for the buttons and the trim since both need to overlap the base and/or the trim. The buttons are not on a seperate uv space but they are far removed from the trim so they won't need to overlap in the mask. The R and G masks will both be 1.0 and the B masks will be 0.212 and 1.00 respectively. 
+So we have 4 masks and two overlapping situations: pattern over design and buttons overtop of everything. We aren't going to use the alpha so we will need to have at least two masks in one of the remaining RGB channels. In this case, we'd put the base mask for the dress in the R channel. We'd put the pattern mask in the green channel so that it's on top of the dress mask, and then we'd use the B channel for the buttons and the trim since both need to overlap the base and/or the trim. The buttons are not in a separate UV space but they are far removed from the trim so they won't need to overlap in the mask. The R and G masks will both be 1.0 and the B masks will be 0.212 and 1.00 respectively. 
 
 <details><summary>Image with additional detail </summary>
 
@@ -86,9 +85,11 @@ In the bottom left window, there are a bunch of things going on. The group of im
 
 </details>
 
+</details>
+
 <details><summary>Getting the ID Map into the MI</summary>
 
-ID Maps are loaded into a material instance the same as other maps. If we did things correctly the ID Map portions should be 95-100% complete. If you are not using the alpha channel but can't figure out how to blank out the channel you can use the Texture editor in UE. Once your good to go its time to look at the SplitNumberPerChannel parameter.
+ID Maps are loaded into a material instance the same as other maps. If we did things correctly the ID Map portions should be 95-100% complete. If you are not using the alpha channel but can't figure out how to blank out the channel you can use the Texture editor in UE. Once your good to go it's time to look at the SplitNumberPerChannel parameter.
 
 <details><summary>How to set Alpha to 0 in UE</summary>
 
@@ -101,7 +102,7 @@ forthcoming...
 
 Now we need to set the SplitNumberPerChannel parameter. This is a vector parameter which means it is made up of 4 parts which is often used for colors (e.g. RGBA) but can also be used to store data. Tekken 8 uses this property to identify and tell the game what values to isolate from the ID Map color channels and set to the appropriate ID numbers. If this parameter is not aligned with what you are using in your ID mask then it's very likely your colors will be messed up or not even work at all.
 
-Insert Image of SplitNumberParameter
+![image](https://github.com/user-attachments/assets/4f9175a7-f342-4106-b7cb-55c3a70e8c33)
 
 If we take the information from Example A which had 1 mask in each of the RGB channels and none in the A channel the split number parameter would read:
 
@@ -116,15 +117,49 @@ I prefer to write this in this format RGBA 1110 and will refer to it like this f
 
 If we look at example B we had 1 mask in each of the R and G channels with 2 in the B channel and none in the alpha. The SplitNumber would be RGBA 1120.
 
-I have an emulated master material with preset_materials you can reference and view in the editor if you want to use them: [Emulated Materials](https://github.com/CDDTreborn/Tekken-8-Resources/raw/refs/heads/main/Materials_v3.7z)
+We also need to understand how the split number and the IDs work together. In example A, we have RGBA 1110 and we need to know what IDs this is affecting. As stated before, each channel has a specific amount of IDs assigned to it and since the IDs are being run through some math we can easily tell which IDs will be active per channel. So I'll show a chart showing how all of this works together using Example A.
 
-That's pretty much all you need to do with regard to the material instances. Just know that as far as I know, only the MI that are used for the main characters, their items, and the avatars are colorable. I also haven't done a lot of extensive research on the avatar materials yet so I recommend sticking with the main character materials. Additionally, we cannot use character materials with cloth physics.
+|Channel|ID|
+|--|--|
+|R|ID01|
+|G|ID05|
+|B|ID09|
+
+We don't care about anything in the Alpha channel since we have no masks there.
+
+For Example B it would look like this...
+|Channel|ID|
+|--|--|
+|R|ID01|
+|G|ID05|
+|B|ID09|
+|B|ID10|
+
+We have one mask in the R and G so we only use the first ID of that range. For B we have two masks so we use the first two IDs in the range.
+
+I have an emulated master material with preset_materials you can install for use in the editor if you want to try them out: [Emulated Materials](https://github.com/CDDTreborn/Tekken-8-Resources/raw/refs/heads/main/Materials_v3.7z)
+
+The only way to use these parameters in your mods is to use 1. Peek's scripting process to import material instances that contain all the parameters from the game, using an MI parented to one of my emulated preset_materials, or creating your own emulated material with the correct parameters. The biggest difference is the functionality of the material instances in the editor; Peeks gives you everything you need quickly but it does not provide a real-time view but will be visible in the game and mine provides a real-time view but could be hard to install if there is a language barrier or unfamiliar with the process.
+
+Only the MI that are used for the main characters, their items, and the avatars are colorable. I also haven't done a lot of extensive research on the avatar materials yet so I recommend sticking with the main character materials. Additionally, we cannot use character materials with cloth physics.
+
+</details>
+
+<details><summary>ID Settings</summary>
+
+Now that you have an ID Map, set your SplitNumber parameter, and understand what IDs you will be working with you can start applying color and other edits to your masks. If using one of the above-mentioned resources you will see something similar to this or exactly this if you are using my resources:
+
+![image](https://github.com/user-attachments/assets/77aecd0a-cd06-4bf7-b5d1-860e9913ff4e)
+
+It's pretty simple. Make sure to check the box next to the ID you'll be changing, and set the color or other parameters as needed.
+
+Before you try and make the items colorable i'd suggest doing a test package to see if the colors are applied correctly. If your mod is using a dummy CI with nothing in it, or a referenced CI that doesn't have your material listed in it then the game will default to whatever is set on the material itself. If your material is working you'll see it...but if not then you won't. If everything is good to go or you don't need to test it out, continue reading.
 
 </details>
 
 <details><summary>What is a CI?</summary>
 The CI is a Customization Item Asset used in the game to override parts of a material instance so that the player can customize their character or item. 
-You can use Fmodel to look up the CI for an item: Content / Character / Item / Customize_Item / (char abbreviation) / (slot category) / CI_. These items allow you to swap out an existing material that is assigned to a mesh, set default coloring options for the item, change some of the material parameters like roughness or metallic and turn on or off IDs. In the community there are two ways of approaching this item...create a custom one yourself or using peek's python scripts to import a game one then edit that. I only know how to make custom ones.
+You can use Fmodel to look up the CI for an item: Content / Character / Item / Customize_Item / (char abbreviation) / (slot category) / CI_. These items allow you to swap out an existing material that is assigned to a mesh, set default coloring options for the item, change some of the material parameters like roughness or metallic, and turn on or off IDs. In the community there are two ways of approaching this item...create a custom one yourself or use Peek's Python scripts to import a game one then edit that. I only know how to make custom ones.
 
 </details>
 
@@ -142,26 +177,11 @@ When you make a custom CI, you will notice that there are "+" next to each array
 
 Before I go into detail, I will go through the process of what happens in this asset.
 
-BLUF: The Assign per Material section provides an index/array for you to set the material to be colored or override an existing material. Within this index is a DesignAssignArray that allows you to set the color and other parameters per ID, decide which IDs will be colorable, and assign them to a color slot. It is important to note that IDs go from 1-16 but indexes go from 0-15. Repeat this process for every material you want to be included in your CI except for references to in-game skin material instances.
+BLUF: The Assign per Material section provides an index/array for you to set the material to be colored or override an existing material. Within this index is a DesignAssignArray that allows you to set the color and other parameters per ID, decide which IDs will be colorable, and assign them to a color slot. It is important to note that IDs go from 1-16 but indexes go from 0-15. Repeat this process for every material you want to be included in your CI except for references to in-game skin material instances. There's some cleanup to be done that we can do once the Design Assign Slot Array is set up. The DesignAssignSlotArray is where you set the slots that correlate with the slots identified in the AssignPerMaterialArray indexes. We don't set up any slot numbers or materials here as it relies on the slot numbers we already defined. The first index will be whatever was set to slot 0 and so on for all of the slots assigned in the materials we included. The final cleanup is making sure that the ScalpMask Index is set to -1, that the slot number in every unused index is set to -1, the IsEditUserAll is set for all materials, the IsEditUser in all indexes in the AssignPerMaterialArray not being used is off and ofc on for the ones its being use for, the same thing for the Is Enable Id, and for the DesignAssignSlotArray each index has the Is Slot turned on.
 
+If all that makes sense then you should be good to go but if you want more information, keep reading. I'm going to demo creating the CI for each of the examples.
 
-But we're here to override so let's start with the Assign Per Material Array.
-
-Press the "+" to create a new index. 
-<details><summary>Screenshot: Assign Per Material Array </summary>
-
-![image](https://github.com/user-attachments/assets/d793a54b-bb97-44f5-80a2-15a177102b21)
-
-</details>
-
-Once that's open and set then it's time to start setting up the index.
-
-
-
-CI - DesignAssignArray...
-
-Additional setup to make things look better in game...
-
+Example A CI:
 
 
 
