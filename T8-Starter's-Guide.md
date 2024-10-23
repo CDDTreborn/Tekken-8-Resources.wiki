@@ -1,4 +1,10 @@
 This guide aims to get you started with modding T8 and setting up any necessary software.
+# Pre-Requisite Software
+
+
+[Visual Studio (Community)](https://visualstudio.microsoft.com/downloads/)
+
+[.Net 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 
 # Install Custom UE5
 Pre-compiled Alternate Link (Courtesy of Stoner backup of Misberave): https://drive.google.com/drive/folders/1TUmRc7qTq1xTUkGcWnPz6-2KuA4RTPOf
