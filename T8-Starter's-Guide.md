@@ -1,6 +1,8 @@
 This guide aims to get you started with modding T8 and setting up any necessary software.
-# Pre-Requisite Software
 
+If you managed to get here without coming through Discord, I urge you to join the ModdingZaibatsu Discord. It's a great community; just be respectful and patient when asking for assistance. 
+
+# Pre-Requisite Software
 
 [Visual Studio (Community)](https://visualstudio.microsoft.com/downloads/)
 
