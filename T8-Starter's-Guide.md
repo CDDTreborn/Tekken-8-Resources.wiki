@@ -39,43 +39,15 @@ The exe for the editor should be here: (Location and folder you saved the engine
 
 # Add basic resources to your project
 
-| | | |
-| -- | -- | -- |
+| | | | |
+| -- | -- | -- | -- |
 |1.|Add SKT_CH_base_msl and SKT_CH_base_prp | Download and unzip [MSL_PRP_SKT](https://github.com/CDDTreborn/Tekken-8-Resources/raw/refs/heads/main/MSL_PRP_SKT.7z). Copy the folder that says "Content" and (using Windows Explorer) paste it into the root folder of your project. Note: It's the folder where your .uproject hangs out. | Why: Tekken 8 uses a master armature/rig for the two different types used in the game: msl and prp. Whenever you import a custom model you will need to reference these SKT depending on what you're doing.|
-|2.| Add Master Material (optional) | Download [Materials_v3_1](https://mega.nz/file/NmURwC5B#wXKOwzJbKFe1nroXtJmnOV1uCysASiMTzb4ubGLMNLg). Unzip then copy and paste the "Content" folder into the root folder of your project.| Why: When modding Tekken 8 we reference material instances to use with our mesh. Two primary options are available: Use a dirty MI or an emulated MI. A dirty MI is a working material instance but you can't view it in editor and an emulated MI is one that a person has reverse-engineered so that it functions in full or part in editor as it does in game. This is for the emulated option.|
+|2.| Add Master Material (optional) | Download [Materials_v3_1](https://mega.nz/file/NmURwC5B#wXKOwzJbKFe1nroXtJmnOV1uCysASiMTzb4ubGLMNLg). Unzip then copy and paste the "Content" folder into the root folder of your project. | Why: When modding Tekken 8 we reference material instances to use with our mesh. Two primary options are available: Use a dirty MI or an emulated MI. A dirty MI is a working material instance but you can't view it in editor and an emulated MI is one that a person has reverse-engineered so that it functions in full or part in editor as it does in game. This is for the emulated option.|
 
 
-## Pre-requisites
-1. [Fmodel](https://fmodel.app/) or [Umodel](https://www.gildor.org/en/projects/umodel) [Umodel with UE5 Materials Setup](https://github.com/CDDTreborn/Tekken-8-Resources/raw/main/umodel_win32_t8.7z). These tools allow you to extract assets from the game but also provide a look at the folder structure of the game. [FModel Setup Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Resources-%E2%80%90-FModel-Setup-and-Basic-Use.)
-
-2. [Blender PSK Import Addon](https://github.com/CDDTreborn/Tekken-8-Resources/raw/main/io_import_scene_unreal_psa_psk_280%20(1).7z). To install, unzip from the folder, due the typical blender install method, but choose the extracted .py file when you hit the Install option.
-3. If you have not set your Blender for Tekken modding, go to [TekkenMods.com Custom Mesh Guide](https://tekkenmods.com/guide/51/importing-custom-meshes-to-tekken-7-using-blender) and scroll down to the Working in Blender section. Follow the instructions to fix Blender FBX export issues.
-
-## Base SKT from Fmodel to Blender
 
 
-1. _In this example, I'll be using Fmodel._ Navigate to Content > Character > Item > shared > skeleton. Then right-click and save SK_CH_base_dummy_msl as psk. Repeat for SK_CH_base_dummy_prp.
 
-<details><img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/edac48c5-40c6-4932-8951-3c5feac203f6 width=50%>
-</details>
-
-2. Upon successful export you will see a message at the bottom saying "Successfully saved and a link to where the export was saved to. If you don't see this box then click on the little white arrows at the bottom of the window. If failed, check the troubleshooting section (insert link).
-
-<details><img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/1aaf4205-7344-4b77-9643-6bc0afa520a9></details>
-
-3. Open Blender and import SK_CH_base_dummy_msl.psk and SK_CH_base_dummy_prp.psk using the .psk addon. These are my import settings. Reorient Bones: OFF, Split UV data: OFF, Don't invert root bone: ON, Scale down: OFF, and sRGB vertex color: ON.
-
-<details><img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/cde5cc20-c695-4cc1-8cb5-75ad6fb490ab></details>
-
-4. Set up your Blender scene for export. In the Scene Tab of the outliner, Set the unit scale to "0.01" and length to "centimeters"
-
-<details><img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/85e890bf-f737-46e5-b663-91b9e33717e4 width=50%></details>
-
-5. At this point you should have done nothing to the mesh besides import so select the msl armature and rig. If new to Blender, the 3d view port is the main area where the mesh is and the Outliner is the section that shows list of all the elements in your blender scene. When selecting multiple objects in the 3d view then select the object, hold shift, then select the next object(s). If selecting multiple objects in the Outliner select the object, hold ctrl, then select the next object(s). NOTE: The mesh for the dummy SK we're using is just a tiny square so make sure you have it selected.
-
-6. With just the armature/rig and the mesh selected go to File > Export > FBX
-
-<details><img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/5191c4ee-f406-45a3-85e6-09331928eb35 width=50%></details>
 
 
 
