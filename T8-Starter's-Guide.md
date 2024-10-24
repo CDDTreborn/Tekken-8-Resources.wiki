@@ -58,10 +58,12 @@ This is a UE project that has certain asset types available that are used in tek
 |1.|Add SKT_CH_base_msl and SKT_CH_base_prp | Download and unzip [MSL_PRP_SKT](https://github.com/CDDTreborn/Tekken-8-Resources/raw/refs/heads/main/MSL_PRP_SKT.7z). Copy the folder that says "Content" and (using Windows Explorer) paste it into the root folder of your project. Note: It's the folder where your .uproject hangs out. | Why: Tekken 8 uses a master armature/rig for the two different types used in the game: msl and prp. Whenever you import a custom model you will need to reference these SKT depending on what you're doing.|
 |2.| Add Master Material (optional) | Download [Materials_v3_1](https://mega.nz/file/NmURwC5B#wXKOwzJbKFe1nroXtJmnOV1uCysASiMTzb4ubGLMNLg). Unzip then copy and paste the "Content" folder into the root folder of your project. | Why: When modding Tekken 8 we reference material instances to use with our mesh. Two primary options are available: Use a dirty MI or an emulated MI. A dirty MI is a working material instance but you can't view it in editor and an emulated MI is one that a person has reverse-engineered so that it functions in full or part in editor as it does in game. This is for the emulated option.|
 
+# Setup Blender
 
-
-
-
+| | | | 
+| -- | -- | -- |
+|1.|Download [Blender 3.6](https://download.blender.org/release/Blender3.6/)| You can use whatever version you wish; however, the most reliable version at the moment is 3.6 LTS which is most compatible with addons used for modding T8.| Here is a link to all the previous versions: https://download.blender.org/release/ |
+|2.|Apply the Armature Fix.||
 
 
 
