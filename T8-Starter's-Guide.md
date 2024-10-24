@@ -2,13 +2,20 @@ This guide aims to get you started with modding T8 and setting up any necessary 
 
 If you managed to get here without coming through Discord, I urge you to join the ModdingZaibatsu Discord. It's a great community; just be respectful and patient when asking for assistance. 
 
-# Pre-Requisite Software
+There is a lot of information here so I've decided to make each section collapsible. 
+
+<details><summary>
+Pre-Requisite Software
+</summary>
 
 [Visual Studio (Community)](https://visualstudio.microsoft.com/downloads/): **IMPORTANT** When choosing what things/modules to include during installation be sure that **Desktop Development with C++** and **.NET desktop development** are checked. Feel free to include more if you wish. 
 
 [.Net 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0). In addition to other things, this will be necessary if you choose to use Peek's super helpful import scripts thru the JSONasAsset plugin, more info on this at the end of this Startup Guide.
 
-# Install Custom UE5
+</details>
+
+<details><summary>Install Custom UE5</summary>
+
 Pre-compiled Alternate Link (Courtesy of Stoner backup of Misberave): https://drive.google.com/drive/folders/1TUmRc7qTq1xTUkGcWnPz6-2KuA4RTPOf
 
 Pre-compiled version: [Part 1](https://mega.nz/file/YiEUnK6S#hV7SmvrWHnuM34Dx5Qmqc0kAaxrWCBfULOMOYpEE2DM)
@@ -21,7 +28,11 @@ Pre-compiled version: [Part 1](https://mega.nz/file/YiEUnK6S#hV7SmvrWHnuM34Dx5Qm
 Once the files are unzipped your engine is essentially done. No need to build or compile you can just use it. It's advised that you save it in a base directory like C: or G: to avoid long file path names in the future. 
 The exe for the editor should be here: (Location and folder you saved the engine to)\Windows\Engine\Binaries\Win64\UnrealEditor.exe
 
-# Setup Custom Project (Koenji's Project)
+</details>
+
+<details><summary>
+Setup Custom Project (Koenji's Project)
+</summary>
 
 This is a UE project that has certain asset types available that are used in tekken 8 that are not available in the default engine that are critical for making any mesh based mods.
 
@@ -33,7 +44,12 @@ This is a UE project that has certain asset types available that are used in tek
 |4.|If you get the dialog box that says you need to compile from source, Open up the root folder of the project and find the .sln. Right-click on it and open with VisualStudio (VS).|(insert error image)|
 |5.|When VS opens, you should see a window on the far right with an outline of what is in the project. Right-Click on "Polaris" and choose "Build". You can see the build process in the window at the bottom of the screen. When complete it will usually say it was successful or provide a list of errors and warnings. Whether it succeeds or fails, go ahead and test if it works
 
-# Setup UE5
+</details>
+
+<details><summary>
+Setup UE5
+</summary>
+
 | | | |
 | -- | -- | -- |
 | 1. | Open up Koenji's project by double clicking on the .uproject in the root folder of the project or opening up the custom UE5 and navigating to the uproject in the root folder of the project. | The root folder is the one that has the .sln and .uproject in it.|
@@ -51,14 +67,22 @@ This is a UE project that has certain asset types available that are used in tek
 | X. | The Output Log is where you may able to identify errors and also confirm that the build was successful. For me, I watch it because I'm impatient and I"m eager to see it finish XD. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/97bf0efe-b957-4259-aa59-6aa261aa180d> |
 | X. | Once the package is done, go to the folder that you selected. The path to your cooked mod files will be: (Your Project Name)\Windows\(Your Project Name)\Content\Paks | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/8da1fd2e-fa6a-4833-bec3-ccbde8812645> |
 
-# Add basic resources to your project
+</details>
+
+<details><summary>
+Add basic resources to your project
+</summary>
 
 | | | | |
 | -- | -- | -- | -- |
 |1.|Add SKT_CH_base_msl and SKT_CH_base_prp | Download and unzip [MSL_PRP_SKT](https://github.com/CDDTreborn/Tekken-8-Resources/raw/refs/heads/main/MSL_PRP_SKT.7z). Copy the folder that says "Content" and (using Windows Explorer) paste it into the root folder of your project. Note: It's the folder where your .uproject hangs out. | Why: Tekken 8 uses a master armature/rig for the two different types used in the game: msl and prp. Whenever you import a custom model you will need to reference these SKT depending on what you're doing.|
 |2.| Add Master Material (optional) | Download [Materials_v3_1](https://mega.nz/file/NmURwC5B#wXKOwzJbKFe1nroXtJmnOV1uCysASiMTzb4ubGLMNLg). Unzip then copy and paste the "Content" folder into the root folder of your project. | Why: When modding Tekken 8 we reference material instances to use with our mesh. Two primary options are available: Use a dirty MI or an emulated MI. A dirty MI is a working material instance but you can't view it in editor and an emulated MI is one that a person has reverse-engineered so that it functions in full or part in editor as it does in game. This is for the emulated option.|
 
-# Setup Blender
+</details>
+
+<details><summary>
+Setup Blender (Under Construction)
+</summary>
 
 | | | | 
 | -- | -- | -- |
@@ -66,7 +90,7 @@ This is a UE project that has certain asset types available that are used in tek
 |2.|Apply the Armature Fix.| You can use the fix that was used in the Tekken 7 Custom Mesh Guide. (link)|
 |3.|Install Addons.|These are free and popular addons that provide very important functions or aid in the process of modding with Blender. The process to install an add-on is very simple. Go to Edit > Preferences > Select Add-Ons. At the top right of the window will be an option to install, click on it and find your .zip or .py add on. If it installs correctly it will show up and you will need to make sure the box is checked to enable it.|
 
-
+</details>
 
 
 
