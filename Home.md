@@ -1,1 +1,25 @@
-Welcome to the Tekken-8-Resources wiki!
+# Welcome to the Tekken-8-Resources wiki!
+
+I have been modding Tekken since 2019. I've used modding as an opportunity to learn more about 3d modelling and game development. I'm addicted to learning and finding ways to improve and figured this is the best way to document what I discover and share it with others. I'm constantly working on a variety of projects and some of the pages are incomplete; however, I will be sure that only complete or workably complete documents are listed in this section. Feel free to look at whatever you wish and share it with others. You can find me and many other highly skilled modders over in the ModdingZaibatsu discord community.
+
+## Level 0 (Getting setup and basic information)
+- [T8 Starter Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Starter's-Guide)
+- [FModel-Setup-and-Basic-Us](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Resources-%E2%80%90-FModel-Setup-and-Basic-Use.)
+- [Tekken 8 Info Dump](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-Info-Dump-(Diary))
+
+## Level 1 (My First Mods)
+- Coming Soon..
+
+## Level 2 (More advanced techniques and guidance)
+- Coming Soon..
+
+## Level 3 (Information on more experimental and in-depth aspects of modding)
+- Coming Soon..
+
+## External Resources
+- **Youtube:** Most of modding issues come from a lack of understanding on how to use our primary tools: Unreal Engine and Blender. If you see anything in the guides or on the discord, ask and then run to YouTube for more info while you wait for a response.
+- **ModdingZaibatsu Discord:** A great community full of all levels of modders. Modding is fun but can be hard so be patient with yourself and others when asking for assistance. Everybody there has lives outside of modding but most of us are willing to help ppl when we have the time, knowledge and opportunity. There are also user created guides and resources.
+- **Google and ChatGPT:** Another common sense source for information. ChatGPT is great but not always accurate so use at your own discretion of course.
+- **TekkenMods.com:** Along with being one of the premium places to find and share Tekken mods there are a good amount of tutorials and guides to reference.
+- **Youtube/Twitch (CDDTReborn):** I do longform video demonstrations of my modding when I have the chance. Since my setup isn't kind enough to let me see the chat I do my best to talk out-loud my thought process and give info on how and why I chose to do something. I'll admit that it's not the most organized but its the only source of Tekken related modding in video form I'm currently aware of.
+-  
