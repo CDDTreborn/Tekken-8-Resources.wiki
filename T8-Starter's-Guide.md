@@ -2,7 +2,7 @@ This guide aims to get you started with modding T8 and setting up any necessary 
 
 If you managed to get here without coming through Discord, I urge you to join the ModdingZaibatsu Discord. It's a great community; just be respectful and patient when asking for assistance. 
 
-There is a lot of information here so I've decided to make each section collapsible. 
+There is a lot of information here so I've decided to make each section collapsible. _It is in your best interest not to skip any of these sections._
 
 <details><summary>
 Pre-Requisite Software
