@@ -37,7 +37,13 @@ The exe for the editor should be here: (Location and folder you saved the engine
 | X. | The Output Log is where you may able to identify errors and also confirm that the build was successful. For me, I watch it because I'm impatient and I"m eager to see it finish XD. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/97bf0efe-b957-4259-aa59-6aa261aa180d> |
 | X. | Once the package is done, go to the folder that you selected. The path to your cooked mod files will be: (Your Project Name)\Windows\(Your Project Name)\Content\Paks | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/8da1fd2e-fa6a-4833-bec3-ccbde8812645> |
 
-# Base Skeleton (SKT) Setup in UE
+# Add basic resources to your project
+
+| | | |
+| -- | -- | -- |
+|1.|Add SKT_CH_base_msl and SKT_CH_base_prp | Download and unzip [MSL_PRP_SKT](https://github.com/CDDTreborn/Tekken-8-Resources/raw/refs/heads/main/MSL_PRP_SKT.7z). Copy the folder that says "Content" and (using Windows Explorer) paste it into the root folder of your project. Note: It's the folder where your .uproject hangs out. | Why: Tekken 8 uses a master armature/rig for the two different types used in the game: msl and prp. Whenever you import a custom model you will need to reference these SKT depending on what you're doing.|
+|2.| Add Master Material (optional) | Download [Materials_v3_1](https://mega.nz/file/NmURwC5B#wXKOwzJbKFe1nroXtJmnOV1uCysASiMTzb4ubGLMNLg). Unzip then copy and paste the "Content" folder into the root folder of your project.| Why: When modding Tekken 8 we reference material instances to use with our mesh. Two primary options are available: Use a dirty MI or an emulated MI. A dirty MI is a working material instance but you can't view it in editor and an emulated MI is one that a person has reverse-engineered so that it functions in full or part in editor as it does in game. This is for the emulated option.|
+
 
 ## Pre-requisites
 1. [Fmodel](https://fmodel.app/) or [Umodel](https://www.gildor.org/en/projects/umodel) [Umodel with UE5 Materials Setup](https://github.com/CDDTreborn/Tekken-8-Resources/raw/main/umodel_win32_t8.7z). These tools allow you to extract assets from the game but also provide a look at the folder structure of the game. [FModel Setup Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Resources-%E2%80%90-FModel-Setup-and-Basic-Use.)
