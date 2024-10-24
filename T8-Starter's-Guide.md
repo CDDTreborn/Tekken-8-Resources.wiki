@@ -4,9 +4,9 @@ If you managed to get here without coming through Discord, I urge you to join th
 
 # Pre-Requisite Software
 
-[Visual Studio (Community)](https://visualstudio.microsoft.com/downloads/)
+[Visual Studio (Community)](https://visualstudio.microsoft.com/downloads/): **IMPORTANT** When choosing what things/modules to include during installation be sure that **Desktop Development with C++** and **.NET desktop development** are checked. Feel free to include more if you wish. 
 
-[.Net 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+[.Net 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0). In addition to other things, this will be necessary if you choose to use Peek's super helpful import scripts thru the JSONasAsset plugin, more info on this at the end of this Startup Guide.
 
 # Install Custom UE5
 Pre-compiled Alternate Link (Courtesy of Stoner backup of Misberave): https://drive.google.com/drive/folders/1TUmRc7qTq1xTUkGcWnPz6-2KuA4RTPOf
@@ -20,6 +20,15 @@ Pre-compiled version: [Part 1](https://mega.nz/file/YiEUnK6S#hV7SmvrWHnuM34Dx5Qm
 
 Once the files are unzipped your engine is essentially done. No need to build or compile you can just use it. It's advised that you save it in a base directory like C: or G: to avoid long file path names in the future. 
 The exe for the editor should be here: (Location and folder you saved the engine to)\Windows\Engine\Binaries\Win64\UnrealEditor.exe
+
+# Setup Custom Project (Koenji's Project)
+
+This is a UE project that has certain asset types available that are used in tekken 8 that are not available in the default engine that are critical for making any mesh based mods.
+
+| | | |
+| -- | -- | -- |
+|1.|Download a pre-built project ([Koejni's Project])(https://github.com/koenjicode/Polaris-Project)| NOTE: When opening the project it will say some things are missing. Just say OK. It will look like it does nothing for a while. Be patient and wait till it opens up, it's building some stuff in the background. I'd give it a good 15 min at least.|
+|2.|If all goes well the project will eventually open and you can proceed to Setup UE5. If not then you may need ||
 
 # Setup UE5
 | | | |
