@@ -27,13 +27,16 @@ This is a UE project that has certain asset types available that are used in tek
 
 | | | |
 | -- | -- | -- |
-|1.|Download a pre-built project ([Koejni's Project])(https://github.com/koenjicode/Polaris-Project)| NOTE: When opening the project it will say some things are missing. Just say OK. It will look like it does nothing for a while. Be patient and wait till it opens up, it's building some stuff in the background. I'd give it a good 15 min at least.|
-|2.|If all goes well the project will eventually open and you can proceed to Setup UE5. If not then you may need ||
+|1.|Download a pre-built project ([Koejni's Project])(https://github.com/koenjicode/Polaris-Project)||
+|2.|When opening the project for the first time, it will ask you what engine you want to use; select the option that looks like the engine you just installed. It will proceed to start generating the project and then say some things are missing. Just say OK. It will look like it does nothing for a while. Be patient and wait till it opens up, it's building some stuff in the background. I'd give it a good 15 min at least.|(insert image of dialog box)|
+|3.|If all goes well the project will eventually open and you can proceed to Setup UE5. | If things do not go well, then verify you have the pre-requisites listed above installed and move to the next steps.|
+|4.|If you get the dialog box that says you need to compile from source, Open up the root folder of the project and find the .sln. Right-click on it and open with VisualStudio (VS).|(insert error image)|
+|5.|When VS opens, you should see a window on the far right with an outline of what is in the project. Right-Click on "Polaris" and choose "Build". You can see the build process in the window at the bottom of the screen. When complete it will usually say it was successful or provide a list of errors and warnings. Whether it succeeds or fails, go ahead and test if it works
 
 # Setup UE5
 | | | |
 | -- | -- | -- |
-| 1. | Download a pre-built project ([Koejni's Project])(https://github.com/koenjicode/Polaris-Project) or create a new one when you start up the editor. NOTE: When opening the pre-built it will say some things are missing. Just say OK and then it will look like it does nothing for a while. Be patient and wait till it opens up, it's building some stuff in the background. I'd give it a good 15 min at least. | |
+| 1. | Open up Koenji's project by double clicking on the .uproject in the root folder of the project or opening up the custom UE5 and navigating to the uproject in the root folder of the project. | The root folder is the one that has the .sln and .uproject in it.|
 | 2. | Go to project settings. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/b14c2d60-66a2-4fb8-9914-8ad5821d6087 width=50%> |
 | 3. | Search for "chunks" and make sure "Generate Chunks" is checked. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/8af70182-4b29-409b-825d-940ac2886224 >
 | 4. | Select Packaging under the Project Section on the left side and make sure "Use Paks" and "Use Io Store" is checked. Also make sure the "Build Configuration" is set to "Shipping" | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/bb24a9d8-25cd-47cd-8dac-92ffaebe0011> | 
