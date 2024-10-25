@@ -4,7 +4,7 @@ I have been modding Tekken since 2019. I've used modding as an opportunity to le
 
 ## Level 0 (Getting setup and basic information)
 - [T8 Starter Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Starter's-Guide)
-- [FModel-Setup-and-Basic-Us](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Resources-%E2%80%90-FModel-Setup-and-Basic-Use.)
+- [FModel-Setup-and-Basic-Use](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Resources-%E2%80%90-FModel-Setup-and-Basic-Use.)
 - [Tekken 8 Info Dump](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-Info-Dump-(Diary))
 
 ## Level 1 (My First Mods)
