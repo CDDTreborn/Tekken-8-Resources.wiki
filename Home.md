@@ -8,7 +8,7 @@ I have been modding Tekken since 2019. I've used modding as an opportunity to le
 - [Tekken 8 Info Dump](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-Info-Dump-(Diary))
 
 ## Level 1 (My First Mods)
-- Coming Soon..
+- [General UI Mod Tutorial](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-General-UI-Mod-Tutorial)
 
 ## Level 2 (More advanced techniques and guidance)
 - Coming Soon..
