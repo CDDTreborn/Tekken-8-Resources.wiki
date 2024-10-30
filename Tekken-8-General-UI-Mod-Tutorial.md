@@ -1,10 +1,10 @@
 # UI Texture Replacement Tutorial
 
 ## Pre-Requisites:
-- Fmodel setup
+- Fmodel setup [Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Resources-%E2%80%90-FModel-Setup-and-Basic-Use.)
 - Graphics Editor Software
-- Custom UE setup
-- Patience
+- Custom UE setup [Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Starter's-Guide)
+- Patience [Guide](https://www.youtube.com/watch?v=nLj7J51FdQQ&pp=ygUIcGF0aWVuY2U%3D)
 
 ## Instructions:
 1. Decide what you want to change.
@@ -35,7 +35,7 @@ They will need to be in the same folder in UE as they are in the game and have t
 - TextureGroup: UI
 - NeverStream: Checked (true)
 
-8. Package the mod, load it into your mods folder for Tekken, and test in-game.
+8. Package the mod [Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-How-to-Package-a-Mod-with-a-Data-Asset), load it into your mods folder for Tekken, and test in-game.
 
 ## UI Folder Reference
 - BP = Battle Pass
