@@ -11,7 +11,7 @@ I have been modding Tekken since 2019. I've used modding as an opportunity to le
 - [General UI Mod Tutorial](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-General-UI-Mod-Tutorial)
 
 ## Level 2 (More advanced techniques and guidance)
-- Coming Soon..
+- [T8 Coloring Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Coloring-Guide-v1.0)
 
 ## Level 3 (Information on more experimental and in-depth aspects of modding)
 - Coming Soon..
