@@ -89,7 +89,7 @@ Setup Blender (Under Construction)
 | | | | 
 | -- | -- | -- |
 |1.|Download [Blender 3.6](https://download.blender.org/release/Blender3.6/)| You can use whatever version you wish; however, the most reliable version at the moment is 3.6 LTS which is most compatible with addons used for modding T8.| Here is a link to all the previous versions: https://download.blender.org/release/ |
-|2.|Apply the Armature Fix.| You can use the fix that was used in the Tekken 7 Custom Mesh Guide. (link)|
+|2.|Apply the Armature Fix.| You can use the fix that was used in the Tekken 7 Custom Mesh Guide. This will need to be done for any version of Blender you choose to use. [Go To Working In Blender Section](https://tekkenmods.com/article/51/importing-custom-meshes-to-tekken-7-using-blender)|
 |3.|Install Addons.|These are free and popular addons that provide very important functions or aid in the process of modding with Blender. The process to install an add-on is very simple. Go to Edit > Preferences > Select Add-Ons. At the top right of the window will be an option to install, click on it and find your .zip or .py add on. If it installs correctly it will show up and you will need to make sure the box is checked to enable it.|
 
 </details>
