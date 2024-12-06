@@ -13,7 +13,7 @@ I have been modding Tekken since 2019. I've used modding as an opportunity to le
 
 ## Level 2 (More advanced techniques and guidance)
 - [T8 Coloring Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Coloring-Guide-v1.0)
-
+- [RGBA ID Value Calculator](https://cddtreborn.github.io/RGBA-Value-Calculator/)
 ## Level 3 (Information on more experimental and in-depth aspects of modding)
 - Coming Soon..
 
