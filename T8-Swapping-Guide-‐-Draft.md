@@ -37,8 +37,22 @@ Contains references to the BI, BCI, and CI
 
 This setup would apply to each of the IPs referenced in the CI.
 
-It's important to understand how it works so you don't do too little or too much work when building your mod. At this point the majority of the assets we are dealing with are just information. In T8 we have to create the assets or dummy versions of them in order to load the reference information into them. 
+It's important to understand how it works so you don't do too little or too much work when building your mod. At this point, the majority of the assets we are dealing with are just information. In T8 we have to create the assets or dummy versions of them to load the reference information into them. 
 
-If I wanted to make a new CS I would need to figure out which CS I want to replace and make a version of it in the game.
+To do this, we need to match the environment in the custom UE to how it is in the game. We can use Fmodel to see the game's structure. In the examples above I made a fictional version of the paths. If those paths don't exist in your project (most won't) you will need to create them. Be very mindful to match everything exactly because misspelling or missing a folder in your reference will send T8 on a wild goose chase that will either cause the game to infinitely load or just crash. Once you create the proper folders, create your reference asset and place it there. If it's an in-game asset then make sure it matches. If it's an asset from a mod you will do the same but need to match the way the previous modders set things up. Using koenji's project you just r-click on a blank place in the Content Browser window and select the asset type you want.
+
+So now that you know how to make a reference and have a general idea of what's happening here is a quick example of how a swap mod would be setup.
+
+A Customize Set mod to change bob's InGameA set to tim's outfit and hair with glasses item loaded.
+
+- CS_bob_InGameA
+- IP_bob_fac_InGameC (In Game Face for bob)
+- IP_tim_har_InGameC (In Game Hair C for tim)
+- IP_tim_bdf_InGameDLC (DLC Full Body item for tim)
+- IP_cmn_gla_InGameA (Common glasses item A)
+
+You would create all four assets. Make sure they are all in their original places to match the game. You will need to fill in the CS but not for the IPs because all we need from them is the reference information that tells the game to load those when we choose CS_bob_InGameA. Load the IPs into the CS. Package the mod and only include the single CS file. Done.
+
+A Item 
 
 
