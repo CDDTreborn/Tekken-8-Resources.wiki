@@ -53,6 +53,6 @@ A Customize Set mod to change bob's InGameA set to tim's outfit and hair with gl
 
 You would create all four assets. Make sure they are all in their original places to match the game. You will need to fill in the CS but not for the IPs because all we need from them is the reference information that tells the game to load those when we choose CS_bob_InGameA. Load the IPs into the CS. Package the mod and only include the single CS file. Done.
 
-A Item 
+A Item Prefab 
 
 
