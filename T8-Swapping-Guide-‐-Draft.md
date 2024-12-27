@@ -80,7 +80,7 @@ An important thing to note is that in T8 there are two types of meshes: unique a
 ## Tutorial with Steps
 
 1. Identify the name of the assets you want to swap.
-You can navigate to Content/UI/Rep_Texture/CUS_CH_Item and find the character folders. In these folders, you will find the thumbnail images for all of the character items and you can find the name of them. You can find the char abbreviation table on my GitHub, Tekkenmods.com, and the modding discord.
+You can navigate to Content/UI/Rep_Texture/CUS_CH_Item and find the character folders. In these folders, you will find the thumbnail images for all of the character items and you can find the name of them. You can find the char abbreviation table on my [GitHub](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-Info-Dump-(Diary)), [Tekkenmods.com](https://tekkenmods.com/documentation/Tekken_8/Basic_Information/Overview/Characters/), and the Modding Zaibatsu Discord information channel.
 EX. Ling's Pheonix dress to Lidia. I find the thumbnail info to get the names of the asset I want and the one I want to replace.
 - T_UI_CUS_CH_item_rat_bdf_phoenix_dress
 - T_UI_CUS_CH_item_cbr_bdf_1p_v2
