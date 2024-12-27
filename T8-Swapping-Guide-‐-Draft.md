@@ -1,7 +1,7 @@
 ## Objective
 This is a guide to help people mod using the swapping technique. Swapping is a simpler mod that tells the game to load a different asset than it normally would. This guide should show you how to do a swap and gain a better understanding of what is happening within the engine.
 
-##Pre-Requisites
+## Pre-Requisites
 
 Before you get too far, please make sure you have the following already set up and working. You can check the main page of my wiki for setup information and links to other prerequisites.
 - UE5 Custom Build
@@ -42,7 +42,7 @@ It's important to understand how it works so you don't do too little or too much
 
 To do this, we need to match the environment in the custom UE to how it is in the game. We can use Fmodel to see the game's structure. In the examples above I made a fictional version of the paths. If those paths don't exist in your project (most won't) you will need to create them. Be very mindful to match everything exactly because misspelling or missing a folder in your reference will send T8 on a wild goose chase that will either cause the game to infinitely load or just crash. Once you create the proper folders, create your reference asset and place it there. If it's an in-game asset then make sure it matches. If it's an asset from a mod you will do the same but need to match the way the previous modders set things up. Using koenji's project you just r-click on a blank place in the Content Browser window and select the asset type you want.
 
-##Asset Directories
+## Asset Directories
 
 Content/Character/Item/
 - Customize_Item
@@ -73,11 +73,11 @@ An Item Prefab mod to swap upper body item from tim onto bob
 
 You would create all four assets. As before, please ensure they are all in their original places to match the game. You will fill in the IP but not the BCI, BI, or CI because we only need the reference info. Load the BI, BCI, and CI into the IP. Package the mod and only include the single IP. Done.
 
-##Unique (MSL only) and Common (MSL+PRP) Meshes
+## Unique (MSL only) and Common (MSL+PRP) Meshes
 
 An important thing to note is that in T8 there are two types of meshes: unique and common. Unique meshes only have one skeletal mesh with the suffix msl. Common meshes have two skeletal meshes with suffixes msl and prp. Aside from the amount of SK for an item the biggest difference is the function of these types of meshes. Unique meshes are pre-proportioned to match a specific character and only that character. You can still combine items but they may not match up correctly and will often not match the heads. The common meshes all use a generic base mesh (one for females and one for males). These common meshes will be changed in the game automatically to the proportions of the character they are assigned to and are the easiest type to swap. All of the upper and lower body items are common items but some characters have unique common items like zafina with her harm, alisa and her robot parts, yoshi and his special body, and jack with his robot arms. 
 
-##Tutorial with Steps
+## Tutorial with Steps
 
 1. Identify the name of the assets you want to swap.
 You can navigate to Content/UI/Rep_Texture/CUS_CH_Item and find the character folders. In these folders, you will find the thumbnail images for all of the character items and you can find the name of them. You can find the char abbreviation table on my GitHub, Tekkenmods.com, and the modding discord.
@@ -103,7 +103,7 @@ Now that everything is created, build the IP by opening it and placing the creat
 - Since we only need one asset in our mod it's easiest to just add an explicit asset by clicking plus sign beside it and then loading our desired asset into it. In this case, we will just be grabbing Lidia's IP (IP_cbr_bdf_1p_v2).
 - Package the mod and you're done.
 
-Common Issues to check for if things don't work when you load them.
+## Common Issues to check for if things don't work when you load them.
 - Improper folder structure
 - Improper spelling of assets  
 - Failing to include a reference
