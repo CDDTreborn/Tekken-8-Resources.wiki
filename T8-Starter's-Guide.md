@@ -96,11 +96,15 @@ Setup Blender (Under Construction)
 
 <details><summary>Common Issues</summary>
 
-For some people, the current version of VS is not working, and found more success using this version: 17.11.5.
+For some people, the current version of VS is not working and found more success using this version: 17.11.5.
 
 Please make sure the file path to your engine is as short as possible so keep it in a folder as close as you can to the Drive you are using or try and limit the number of characters in the folder names.
 
 Ensure you have the pre-requisite software installed before opening the custom engine and the custom project. This will give you the best chance of things working without needing extra steps.
+
+If you need to build/compile from source, choose build and not rebuild unless you want the entire project rebuilt rather than just the portions that require it.
+
+Before building, make sure all versions of UE are closed.
 
 </details>
 
