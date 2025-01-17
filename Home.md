@@ -11,6 +11,7 @@ I have been modding Tekken since 2019. I've used modding as an opportunity to le
 ## Level 1 (My First Mods)
 - [General UI Mod Tutorial](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-General-UI-Mod-Tutorial)
 - [T8 Swapping Guide (Beginner)](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Swapping-Guide-(Beginner)) / [Video Demo](https://www.youtube.com/live/ExazH4n6bC0)
+- [Tekken 8 ‐ Referencing Assets](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-%E2%80%90-Referencing-Assets)
 ## Level 2 (More advanced techniques and guidance)
 - [T8 Coloring Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Coloring-Guide-v1.0)
 - [RGBA ID Value Calculator](https://cddtreborn.github.io/RGBA-Value-Calculator/)
