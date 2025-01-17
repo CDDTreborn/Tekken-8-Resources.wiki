@@ -1,5 +1,7 @@
 # How to create a reference asset in UE5.
 
+[Demo Video on YouTube](https://www.youtube.com/live/dSxGzNsGb38)
+
 ## Pre-requisites
 - Fully set up and working custom UE engine and project
 - Fmodel setup and working
