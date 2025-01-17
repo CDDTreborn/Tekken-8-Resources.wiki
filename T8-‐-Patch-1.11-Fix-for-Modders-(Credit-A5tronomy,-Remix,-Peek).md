@@ -2,6 +2,8 @@
 I did not make the updated header, credit goes to A5tronomy and Remix for the assistance.
 Peek also has an updated fork with more code updates available on his GitHub, I'll include his instructions below as well.
 
+[Demo Video](https://www.youtube.com/live/sel-JLPDAKE)
+
 ## Instructions:
 
 1. Download the Polaris.z7 and unzip. [Link](https://github.com/CDDTreborn/Tekken-8-Resources/blob/main/Fix_T8_Patch1_11_for_Modders.7z)
