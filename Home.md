@@ -2,6 +2,9 @@
 
 I have been modding Tekken since 2019. I've used modding as an opportunity to learn more about 3d modelling and game development. I'm addicted to learning and finding ways to improve and figured this is the best way to document what I discover and share it with others. I'm constantly working on a variety of projects and some of the pages are incomplete; however, I will be sure that only complete or workably complete documents are listed in this section. Feel free to look at whatever you wish and share it with others. You can find me and many other highly skilled modders over in the ModdingZaibatsu discord community.
 
+Update: This is a link to a mega folder where I'll put the mods I create through demonstrations on my stream.
+Mega Folder: https://mega.nz/folder/dnElQLYD#dh2FQqRtW-LRIiQPvAnseA
+
 ## Level 0 (Getting setup and basic information)
 - [T8 Starter Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Starter's-Guide)
 - [Full Custom UE5 Install Demo+ (YouTube)](https://www.youtube.com/watch?v=zZwPwi6E-N0&t=710s)
