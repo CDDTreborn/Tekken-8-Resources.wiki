@@ -38,7 +38,7 @@ This is a UE project that has certain asset types available that are used in tek
 
 | | | |
 | -- | -- | -- |
-|1.|Download a pre-built project ([Koejni's Project])(https://github.com/koenjicode/Polaris-Project) IMPORTANT: Due to changes in T8 after Patch 1.11 it's advised to use [Peek's Project](https://github.com/peek6/Polaris-Project).||
+|1.|Download a pre-built project ([Koejni's Project])(https://github.com/koenjicode/Polaris-Project) IMPORTANT: Due to changes in T8 after Patch 1.11 it's advised to use [Peek's Project](https://github.com/peek6/Polaris-Project) for now if just beginning.||
 |2.|When opening the project for the first time, it will ask you what engine you want to use; select the option that looks like the engine you just installed. It will proceed to start generating the project and then say some things are missing. Just say OK. It will look like it does nothing for a while. Be patient and wait till it opens up, it's building some stuff in the background. I'd give it a good 15 min at least.|(insert image of dialog box)|
 |3.|If all goes well the project will eventually open and you can proceed to Setup UE5. | If things do not go well, then verify you have the pre-requisites listed above installed and move to the next steps.|
 |4.|If you get the dialog box that says you need to compile from source, Open up the root folder of the project and find the .sln. Right-click on it and open with VisualStudio (VS).|(insert error image)|
