@@ -42,3 +42,52 @@ A modder notices that a character has a lower body item Dress that uses MI_CH_po
 The modder creates the Dirty MI by making a material and names it MI_CH_pop_btm_dress (they are using a M instead of a MI because you can't add anything to a MI). They place and name the dirty MI be exactly the same in their editor as it would be in-game. In the material they add a 2DTextureParameter named "BaseColor". They then make their custom MI and set its parent as the dirty version of MI_CH_pop_btm_dress and call it MI_flowerskirt. When they open their MI and set its parent they don't see any parameters to change. This is because you can't just create the parameter, it needs to be connected to it's material stack. They make the change and connect it to base color input in their material and when they open up MI_flowerdress they can now see the BaseColor parameter with whatever default texture they loaded in the dirty MI. They set up their mod and check it out in game but the coloring looks all crazy. This is because they didn't understand inheritance and a
 or Modders
 
+# Coloring Concepts 
+
+## ID Masking (Materials)
+
+### Key Terms to Understand
+
+**Textures:** Images made up of 4 channels: Red, Green, Blue, Alpha
+
+**Channel:** Part of a texture that holds values ranging from 0 (black) to 1 (white). These can be fully filled images or greyscale images depending on their intended use.
+
+**Flat Texture:** The visual combination of all 4 channels.
+
+**Channel Packed Texture:** A texture built with the intent to use each channel separately rather than as a whole.
+
+**Masking:** The process of isolating a specific area of a texture.
+
+**ID:** A specific mask within a texture.
+
+Standard Color Combinations with channels:
+Red = RGB/100
+Green = RGB/010
+Blue = RGB/001
+Cyan = RGB/011
+Magenta = RGB/101
+Yellow = RGB/110
+White = RGB/111
+Black = RGB/000
+
+### Common Masking Methods:
+
+**Black and White Masks (Flat Texture)**
+1 ID:
+- Black is used as a color or as a part to ignore
+- White is the area that will be colored
+2 ID:
+- Black and white are both used as a separate ID.
+* Red and Black are also very commonly used
+
+**4 Color ID Simple (Flat Texture)**
+- Typically uses only Red, Green, Blue, and Black
+- Each section of the texture is used as an ID
+
+**4 Color ID Packed (Channel Packed)**
+- Each channel is used and may overlap.
+- Values in the channel are typically 0 or 1 with no gradient
+
+**8 Color RGBA CMYK ID (Flat Texture)**
+- Allows for the use of 8 different masks based on the isolation of these primary colors
+- This requires the use of a function within the shader to isolate specific color values. For example: C/Cyan is made from
