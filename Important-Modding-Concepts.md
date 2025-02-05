@@ -1,12 +1,12 @@
-# Unreal Engine Concepts
+# Unreal Engine
 
-## Reference
+## Referencing
 
 This concept is pretty simple but not always intuitive. The concept of reference is that assets don't need to include other assets within them in order to utilize them. For example, when you apply a material or material instance to a skeletal mesh it looks like you have added it to the mesh; however, you have only told the engine/game where to find the material so it can be used. The same thing applies to materials when you assign a parent to a material instance. The game will inherit all the attributes of the parent item being referenced but the attributes aren't actually held within the material instance. 
 
 You can visualize this concept by simply going into an asset and hovering over another asset you have incorporated in it and see the file path to where the asset actually is. If you were to move the asset to a different location and re-check the reference you will see that it has changed.
 
-Referencing and Modding
+### Referencing and Modding
 
 This is an extremely powerful tool for modders as it allows us to redirect the game by telling it to follow a different file path and lead it to our custom assets or a different asset within the game. It can also save us time from creating an asset (e.g. material or Customize_Item asset) when we have no intentions of changing them.
 
@@ -42,9 +42,13 @@ A modder notices that a character has a lower body item Dress that uses MI_CH_po
 The modder creates the Dirty MI by making a material and names it MI_CH_pop_btm_dress (they are using a M instead of a MI because you can't add anything to a MI). They place and name the dirty MI be exactly the same in their editor as it would be in-game. In the material they add a 2DTextureParameter named "BaseColor". They then make their custom MI and set its parent as the dirty version of MI_CH_pop_btm_dress and call it MI_flowerskirt. When they open their MI and set its parent they don't see any parameters to change. This is because you can't just create the parameter, it needs to be connected to it's material stack. They make the change and connect it to base color input in their material and when they open up MI_flowerdress they can now see the BaseColor parameter with whatever default texture they loaded in the dirty MI. They set up their mod and check it out in game but the coloring looks all crazy. This is because they didn't understand inheritance and a
 or Modders
 
-# Coloring Concepts (In Draft)
+## Physics (Cloth) (In-development)
+## Physics (Bone) (In-development)
+## Data Asset / Mod Packaging (In-development)
 
-## ID Masking (Materials)
+# 3d Modelling
+
+## ID Masking/Coloring (Materials)
 
 ### Key Terms to Understand
 
@@ -91,3 +95,7 @@ or Modders
 **8 Color RGBA CMYK ID (Flat Texture)**
 - Allows for the use of 8 different masks based on the isolation of these primary colors
 - This requires the use of a function within the shader to isolate specific color values. For example: C/Cyan is made from
+
+## Weight Painting (In-development)
+## Rigging Concepts (In-development)
+
