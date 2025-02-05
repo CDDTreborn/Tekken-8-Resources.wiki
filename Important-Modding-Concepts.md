@@ -60,15 +60,15 @@ or Modders
 
 **ID:** A specific mask within a texture.
 
-Standard Color Combinations with channels:
-Red = RGB/100
-Green = RGB/010
-Blue = RGB/001
-Cyan = RGB/011
-Magenta = RGB/101
-Yellow = RGB/110
-White = RGB/111
-Black = RGB/000
+**Standard Color Combinations with channels:**
+- Red = RGB/100
+- Green = RGB/010
+- Blue = RGB/001
+- Cyan = RGB/011
+- Magenta = RGB/101
+- Yellow = RGB/110
+- White = RGB/111
+- Black = RGB/000
 
 ### Common Masking Methods:
 
