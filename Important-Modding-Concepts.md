@@ -42,7 +42,7 @@ A modder notices that a character has a lower body item Dress that uses MI_CH_po
 The modder creates the Dirty MI by making a material and names it MI_CH_pop_btm_dress (they are using a M instead of a MI because you can't add anything to a MI). They place and name the dirty MI be exactly the same in their editor as it would be in-game. In the material they add a 2DTextureParameter named "BaseColor". They then make their custom MI and set its parent as the dirty version of MI_CH_pop_btm_dress and call it MI_flowerskirt. When they open their MI and set its parent they don't see any parameters to change. This is because you can't just create the parameter, it needs to be connected to it's material stack. They make the change and connect it to base color input in their material and when they open up MI_flowerdress they can now see the BaseColor parameter with whatever default texture they loaded in the dirty MI. They set up their mod and check it out in game but the coloring looks all crazy. This is because they didn't understand inheritance and a
 or Modders
 
-# Coloring Concepts 
+# Coloring Concepts (In Draft)
 
 ## ID Masking (Materials)
 
