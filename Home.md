@@ -18,6 +18,7 @@ Mega Folder: https://mega.nz/folder/dnElQLYD#dh2FQqRtW-LRIiQPvAnseA
 - [Tekken 8 Info Dump](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-Info-Dump-(Diary))
 - [Tekken 8 Modding Q&A](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Modding-Problems-and-Solutions)
 ## Level 1 (My First Mods)
+- [Important Modding Concepts](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Important-Modding-Concepts)
 - [General UI Mod Tutorial](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-General-UI-Mod-Tutorial)
 - [T8 Swapping Guide (Beginner)](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Swapping-Guide-(Beginner)) / [Video Demo](https://www.youtube.com/live/ExazH4n6bC0)
 - [Tekken 8 ‐ Referencing Assets w/Video](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-%E2%80%90-Referencing-Assets)
