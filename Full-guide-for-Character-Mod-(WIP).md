@@ -1,0 +1,75 @@
+How to mod tekken 8 (characters)
+1. Setup UE
+2. Setup Blender
+- python code fix
+2a. I advise getting the following addons:
+- textools
+- psk/psa importer
+2b. If 1st time using blender watch a few beginner blender videos on YouTube to get familiar with the software.
+Also advised to watch a few videos on the following topics:
+- Rigging and weight painting
+- UV Maps
+- Setting up a PBR shader
+3. Setup Fmodel
+4. Download base mesh blend files for male and female
+- female base mesh
+- male base mesh
+4. Determine the type of mod
+4a. If modding an in game asset use fmodel to extract the asset as psk and use a blender addon/extension to import.
+4b. If modding an out of game asset import to blender. If the mesh is not fbx, gltf, or obj it may require an additional addon.
+
+This section will continue for importing an out of game mesh.
+
+1. Decide if doing a common (multiple chars) mod or unique (specific char) mod.
+- For unique, import the msl only base mesh for the character. Import the head for the character as well.
+- For common, import the common msl for female/male.
+ Since all heads are setup as common in game u can use the base mesh file or extract it from fmodel.
+If using the common setup I advise doing the following prep work.
+
+Head prep.
+1. In edit mode, set selection to faces. 
+Select the head area by hovering over the head and hitting L to select all linked. 
+Hold shift and do the same for both ears. 
+Ctrl+i to select inverse. 
+Hit X then delete faces. You should be left with a hollow head. 
+Hit A to select all then in select menu go to select boundary loops. 
+With loops selected go to mesh > cleanup > merge by distance. 
+If the mesh has triangles then go to Face menu and hit tris to quads...a small black box will be at the bottom left...make sure u select compare uvs, materials, and seams.
+
+Body prep (adding the head)
+Select the head then shift Select body. R-click then select join.
+In edit mode, with face select on, hover over the head and Ctrl L to select linked. 
+Then hold shift and do the same for any parts of the body that touch the neck. 
+With these selected go to select menu and choose boundary loops.
+Go to mesh then cleanup then merge by distance.
+
+Joining the head will un parent it from its rig and it will now be parented to the body rig. Delete the head rig.
+
+Additional prep for common body
+(Forthcoming)
+
+2. Import ur custom mesh
+3. Align ur common mesh to match the base mesh. If the mesh has an armature then use the armature to scale the body in object mode with a focus on matching up the grain areas and centering it to the tekken nase mesh.
+5. Once scale looks ok then select the mesh and armature and hit ctrl a, apply all transforms.
+4. Use pose mode to match the custom mesh to the tekken mesh. Focus on major areas like the hip, knees, feet, armpits, elbow, wrist, breast (females), base of the neck, chin, and head. For the hands and fingers, try and match them up as good as possible.
+
+If u are somewhat familiar with blender u can do this bone method.
+- turn on the built in rigify addon for blender.
+- go to add > armature > human.
+- scale up the armature to roughly match the tekken mesh.
+- select armature ctrl+a then apply all transforms.
+- bone edit mode select the left side lower arm, hand, fingers, and the root bone. 
+- Ctrl+i to select inverse. 
+- x to delete bones.
+In bone edit mode set snap to volume and center.
+- position the bones to the tekken mesh.
+- reference image
+- r-click symetrize to get the right side bones created.
+- objective model label armature as destination.
+- duplicate armature and label it custom/source
+- repeat the process with the source armature but on the custom mesh. If ur mesh is symmetrical then turn x-axis mirror so u only need to do it once. If asymmetrical turn on  mirror to get a rough match then turn it off and position the right side bones the same as the left.
+- once complete select all bones except the root and switch to pose mode.
+- with bones still selected go to 
+
+ture 
+- if it's not 3xact u can edit this later.
