@@ -53,7 +53,7 @@ Additional prep for common body
 5. Once scale looks ok then select the mesh and armature and hit ctrl a, apply all transforms.
 4. Use pose mode to match the custom mesh to the tekken mesh. Focus on major areas like the hip, knees, feet, armpits, elbow, wrist, breast (females), base of the neck, chin, and head. For the hands and fingers, try and match them up as good as possible.
 
-If u are somewhat familiar with blender u can do this bone method.
+If u are somewhat familiar with blender u can do this bone method. Note: if custom mesh has disconnected parts this method may not work well.
 - turn on the built in rigify addon for blender.
 - go to add > armature > human.
 - scale up the armature to roughly match the tekken mesh.
@@ -69,7 +69,10 @@ In bone edit mode set snap to volume and center.
 - duplicate armature and label it custom/source
 - repeat the process with the source armature but on the custom mesh. If ur mesh is symmetrical then turn x-axis mirror so u only need to do it once. If asymmetrical turn on  mirror to get a rough match then turn it off and position the right side bones the same as the left.
 - once complete select all bones except the root and switch to pose mode.
-- with bones still selected go to 
+- with bones still selected go to assign automatic weights by bone.
 
-ture 
-- if it's not 3xact u can edit this later.
+In object mode select both of ur created armatures and go to pose mode.
+Select the source bone for the lower arm then the same bone on the destination armature. Turn on mirror. Hit shift-s then select snap to active. Repeat the process in this order: lower arm, hand, pinky 0-3, ring, middle, index, thumb. For the fingers u may need to scale them before snapping. I advise turning it from global to normal then scaling by the axis that points down the finger. U can isolate ur scale by hiting s then the axis (x/y/z) then rolling the mouse up/down. Holding shift while u move the mouse can help be more accurate. The goal is to line up the joints of the bones. If the bones did not mirror correctly, turn off mirror and repeat for the opposing side. Id u positioned the bones well then ur custom mesh forearms, hands and fingers should be very well placed. U may still need to do some additional mesh edits for a cleaner match.
+
+6. Now that ur mesh is all matched up u will need to transfer weights.
+7. Select the 
