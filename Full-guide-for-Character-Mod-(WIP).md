@@ -52,6 +52,7 @@ Additional prep for common body
 3. Align ur common mesh to match the base mesh. If the mesh has an armature then use the armature to scale the body in object mode with a focus on matching up the grain areas and centering it to the tekken nase mesh.
 5. Once scale looks ok then select the mesh and armature and hit ctrl a, apply all transforms.
 4. Use pose mode to match the custom mesh to the tekken mesh. Focus on major areas like the hip, knees, feet, armpits, elbow, wrist, breast (females), base of the neck, chin, and head. For the hands and fingers, try and match them up as good as possible.
+Once posing is done, apply the pose by going to modifiers, armature, then apply pose.
 
 If u are somewhat familiar with blender u can do this bone method. Note: if custom mesh has disconnected parts this method may not work well.
 - turn on the built in rigify addon for blender.
@@ -74,5 +75,12 @@ In bone edit mode set snap to volume and center.
 In object mode select both of ur created armatures and go to pose mode.
 Select the source bone for the lower arm then the same bone on the destination armature. Turn on mirror. Hit shift-s then select snap to active. Repeat the process in this order: lower arm, hand, pinky 0-3, ring, middle, index, thumb. For the fingers u may need to scale them before snapping. I advise turning it from global to normal then scaling by the axis that points down the finger. U can isolate ur scale by hiting s then the axis (x/y/z) then rolling the mouse up/down. Holding shift while u move the mouse can help be more accurate. The goal is to line up the joints of the bones. If the bones did not mirror correctly, turn off mirror and repeat for the opposing side. Id u positioned the bones well then ur custom mesh forearms, hands and fingers should be very well placed. U may still need to do some additional mesh edits for a cleaner match.
 
-6. Now that ur mesh is all matched up u will need to transfer weights.
-7. Select the 
+6. Now that ur mesh is all matched up u will need to apply the pose like u did before.
+6. The next step is to transfer weights.
+7. Select the custom mesh, go to vertex groups and deleta all groups. Select the tekken mesh, then shift Select the custom mesh and with both selected go to weight paint mode. Go to weights and select transfer weights. A small box will be in the bottom left. Set to nearest face interpolated, by name, and make sure it says replace.
+8. In object mode select the custom mesh, shift Select the tekken armature and rclick parent > armature deform.
+9. Now select tekken armature and go to pose mode, u should be able to move the bones and ur custom mesh will move to.
+If ur custom mesh is in parts u will need to repeat this process for all parts.
+Note: weight transfer may not work well with unjoined mesh but joining mesh may also have undesirable effects. If this is the case then select all parts of ur mesh and hit shift D to duplicate... with all parts still selected hit rclick join...and rename this to something to let u know its joined. Select the dupe and go into edit mode, hit a to select all then mesh cleanup merge by distance. Transfer tekken weights to this duplicate and parent it to the tekken armature. If it looks good and all weights look fine then just use this. If the join messed it up then just transfer weights from ur duplicate to each part of the original custom mesh.
+Keep whatever custom mesh parts that work for u and clear the rest (delete or put into a separate collection)
+At this point the mesh is good to export and it's time to work with textures.
