@@ -24,7 +24,7 @@ Mega Folder: https://mega.nz/folder/dnElQLYD#dh2FQqRtW-LRIiQPvAnseA
 - [Tekken 8 ‐ Referencing Assets w/Video](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/Tekken-8-%E2%80%90-Referencing-Assets)
 ## Level 2 (More advanced techniques and guidance)
 - [T8 Coloring Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Coloring-Guide-v1.0)
-- [RGBA ID Value Calculator](https://cddtreborn.github.io/RGBA-Value-Calculator/)
+- [RGBA ID Value Calculator](https://cddtreborn.github.io/RGBA-Value-Calculator/) ** Temporarily Broken
 ## Level 3 (Information on more experimental and in-depth aspects of modding)
 - Coming Soon..
 
