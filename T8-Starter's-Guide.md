@@ -8,7 +8,19 @@ There is a lot of information here so I've decided to make each section collapsi
 Pre-Requisite Software
 </summary>
 
-[Visual Studio (Community)](https://visualstudio.microsoft.com/downloads/): **IMPORTANT** 1. When choosing what things/modules to include during installation be sure that **Desktop Development with C++** and **.NET desktop development** are checked. Feel free to include more if you wish. 
+[Visual Studio (Community)](https://visualstudio.microsoft.com/downloads/): 
+
+**IMPORTANT** You need to have installed in Visual. [SOURCE](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine?application_version=5.2)
+Workloads:
+- NET desktop development
+- Desktop development with C++
+- Universal Windows Platform development
+- Game development with C++
+Components:
+- Windows 10 SDK (10.0.18362 or Newer)
+- A not too recent version of MSVC v143 if you're using VS 2022, confirmed to be working is MSVC v143 - VS 2022 C++ x64/86 build tools (v14.34- 17.4) (Out of support) and maybe
+- C++ profiling tools
+- C++ AddressSanitizer
 
 [.Net 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0). In addition to other things, this will be necessary if you choose to use Peek's super helpful import scripts thru the JSONasAsset plugin, more info on this at the end of this Startup Guide.
 
