@@ -34,4 +34,4 @@ Mega Folder: https://mega.nz/folder/dnElQLYD#dh2FQqRtW-LRIiQPvAnseA
 - **Google and ChatGPT:** Another common sense source for information. ChatGPT is great but not always accurate so use at your own discretion of course.
 - **[TekkenMods.com](http://tekkenmods.com):** Along with being one of the premium places to find and share Tekken mods there are a good amount of tutorials and guides to reference.
 - **[Youtube](https://www.youtube.com/@CDDT/streams)/[Twitch (CDDTReborn)](https://www.twitch.tv/cddtreborn/):** I do longform video demonstrations of my modding when I have the chance. Since my setup isn't kind enough to let me see the chat I do my best to talk out-loud my thought process and give info on how and why I chose to do something. I'll admit that it's not the most organized but its the only source of Tekken related modding in video form I'm currently aware of.
--  
+-  **[CDDT Base Project](https://mega.nz/file/0q9m1Q4Q#NbMKzNZBiQqESIJnYr-OuduIQMTcAr-zBRfhGyTlEzM):** This is the project I it's pretty much the same as everyone else but i also have GFur enabled. I'm not UE5 technical guy so it's kind of a use at your own risk type of thing XD.
