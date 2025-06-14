@@ -391,12 +391,15 @@ Tables of different abbreviations in the game for various assets
 | Character Name | Abbreviation | Character ID |
 |--|--|--|
 | Alisa | mnt | 18 |
+| Anna | kgr | ? |
 | Angel Jin | xxa | 117 |
+| Armor King | ? | ? |
 | Asuka | der | 11 |
 | Azazael | got | 32 |
 | Azucena | cat | 29 |
 | Bryan | cht  | 7 |
 | Claudio | ctr | 19 |
+| Clive | okm | ? |
 | Common Female | cf0 | 0 |
 | Common Male | cm0 | 0 |
 | Dragunov | kmd | 15 |
@@ -406,6 +409,7 @@ Tables of different abbreviations in the game for various assets
 | Devil Reina | x28 |  
 | Eddy | dog | ? |
 | Feng | klw | ? |
+| Heihachi | bee | ? |
 | Hwoarang | snk | ? |
 | Jack 8 | ccn | 10 |
 | Jin | ant | 6 |
