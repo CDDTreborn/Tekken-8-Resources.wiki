@@ -1,3 +1,5 @@
+Current as of 27 July 2026
+
 This guide aims to get you started with modding T8 and setting up any necessary software.
 
 If you managed to get here without coming through Discord, I urge you to join the ModdingZaibatsu Discord. It's a great community; just be respectful and patient when asking for assistance. 
@@ -28,43 +30,49 @@ Components:
 
 <details><summary>Install Custom UE5</summary>
 
-Pre-compiled Alternate Link (Courtesy of Stoner backup of Misberave): https://drive.google.com/drive/folders/1TUmRc7qTq1xTUkGcWnPz6-2KuA4RTPOf
+## **** UPDATED ENGINE Courtesy of A5tronomy and the other Modding Gurus ****
+[New Engine and Project Install Demonstration](https://www.youtube.com/live/XWFrBSP-J3o?si=hqZGVEw_dW1RfjzI)
 
-Pre-compiled version: [Part 1](https://mega.nz/file/YiEUnK6S#hV7SmvrWHnuM34Dx5Qmqc0kAaxrWCBfULOMOYpEE2DM)
-[Part 2](https://mega.nz/file/p6dHnRAB#zKuRJptHd0L8fUrYH41j62RwjT-QMgkQz3sDhdwF2yM)
+1. Download the current engine and project 
+- [Updated Precompiled Engine](https://drive.google.com/file/d/1O2n4W3UxMcAbfr3XoWhgXFXxbULimdqp/view)
+- [Direct Link to the Pre-release](https://github.com/a5tronomy/Polaris/tree/pre-release)
 
-*NOTE: I moved the hosting of files to mega.nz and it may have a daily download limit of 5gb. Each part is just under 5GB if you don't have an account with them.
+_Note from the A5tronomy_
+"The new custom engine is done. It's the one that allows the cooking of custom materials that are compatible with the game. Additionally, I also modified to the Primary Asset Label to be more useful for packing mods. Wwise is included too
+The new Polaris UE project will be released soon too on GitHub. I will make another ping once it's out
 
-<img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/7da50b1a-d4e5-45e3-8e25-0cef9ef9f61e width=50% height=50%>
+ALSO, PLEASE DO NOT USE THE CURRENT VERSION OF THE PROJECT TO MAKE STAGE MODS. THE STAGE TEMPLATES AND CLASSES NEED TO BE UPDATED."
 
-Once the files are unzipped your engine is essentially done. No need to build or compile you can just use it. It's advised that you save it in a base directory like C: or G: to avoid long file path names in the future. 
-The exe for the editor should be here: (Location and folder you saved the engine to)\Windows\Engine\Binaries\Win64\UnrealEditor.exe
+2. Once the files are unzipped, your engine is essentially done. No need to build or compile you can just use it. It's advised that you save it in a base directory like C: or G: to avoid long file path names in the future. Avoid putting any spaces between filenames; use "_" if necessary for most reliable results.
 
-</details>
-
-<details><summary>
-Setup Custom Project (Koenji's Project)
-</summary>
-
-This is a UE project that has certain asset types available that are used in tekken 8 that are not available in the default engine that are critical for making any mesh based mods.
-
-| | | |
-| -- | -- | -- |
-|1.|Download a pre-built project ([Koenji's Project])(https://github.com/koenjicode/Polaris-Project) IMPORTANT: Due to changes in T8 after Patch 1.11 it's advised to use [Peek's Project](https://github.com/peek6/Polaris-Project) for now if just beginning.||
-|2.|When opening the project for the first time, it will ask you what engine you want to use; select the option that looks like the engine you just installed. It will proceed to start generating the project and then say some things are missing. Just say OK. It will look like it does nothing for a while. Be patient and wait till it opens up, it's building some stuff in the background. I'd give it a good 15 min at least.|(insert image of dialog box)|
-|3.|If all goes well the project will eventually open and you can proceed to Setup UE5. | If things do not go well, then verify you have the pre-requisites listed above installed and move to the next steps.|
-|4.|If you get the dialog box that says you need to compile from source, Open up the root folder of the project and find the .sln. Right-click on it and open with VisualStudio (VS).|(insert error image)|
-|5.|When VS opens, you should see a window on the far right with an outline of what is in the project. Right-Click on "Polaris" and choose "Build". You can see the build process in the window at the bottom of the screen. When complete it will usually say it was successful or provide a list of errors and warnings. Whether it succeeds or fails, go ahead and test if it works
+The .exe for the editor should be here: (Location and folder you saved the engine to)\Windows\Engine\Binaries\Win64\UnrealEditor.exe
 
 </details>
 
 <details><summary>
-Setup UE5
+Setup Custom Project (A5's Project)
+</summary>
+
+This is a UE project that has certain asset types available that are used in tekken 8 that are not available in the default engine critical for making any mesh-based mods. This project is also fixed so that mods aren't broken after the 2.0.3 patch.
+
+[New Engine and Project Install Demonstration](https://www.youtube.com/live/XWFrBSP-J3o?si=hqZGVEw_dW1RfjzI)
+| | |
+| -- | -- |
+|1.|Download the zipped form of the most current pre-built project [A5 Pre-release](https://github.com/a5tronomy/Polaris/tree/pre-release). This is fully compatible with the newest engine and includes the fix that broke mods after S2 Patch 2.0.3 |
+|2.|Unzip the downloaded project and **go to the root folder of the project**; it will have a .uproject file. R-click on the .uproject file and look for an option to "**Switch Unreal Engine version**". (In Windows 11, I have to go to the "More Options" tab). Select the folder that contains the "Engine" folder...not the Engine folder itself. When you hit OK it should start generating project files. **Once complete, you should end up with a few new folders and a .sln file.** |
+|3.|When you open the project, you will get a window asking you to build some stuff...say OK. You should then get another window that says it can't help you because some stuff is outdated...say OK. 
+|4.|Open up the .sln (double-click) and view it in Visual Studio (VS). In the top header section of VS you should see two dropdown boxes...you want the first one to read "Development Editor" and the one next to it "Win 64". On the far right, there should be a window labeled "Solution Explorer". In that window, you should see a folder hierarchy, find "Polaris", r-click on it and select "Build".|
+|5.|If everything is good, it will finish and say "Build Succeeded" in the Output window at the bottom of the screen. If not, bring your errors to the modding zaibatsu; hopefully, the community can help sort things out. |
+|6.|Close VS and open your project.
+</details>
+
+<details><summary>
+Setting up the Project in UE5
 </summary>
 
 | | | |
 | -- | -- | -- |
-| 1. | Open up Koenji's project by double clicking on the .uproject in the root folder of the project or opening up the custom UE5 and navigating to the uproject in the root folder of the project. | The root folder is the one that has the .sln and .uproject in it.|
+| 1. | Open up your project by double-clicking on the .uproject in the root folder of the project or opening up the custom UE5 and navigating to the uproject in the root folder of the project. | The root folder is the one that has the .sln and .uproject in it.|
 | 2. | Go to project settings. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/b14c2d60-66a2-4fb8-9914-8ad5821d6087 width=50%> |
 | 3. | Search for "chunks" and make sure "Generate Chunks" is checked. | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/8af70182-4b29-409b-825d-940ac2886224 >
 | 4. | Select Packaging under the Project Section on the left side and make sure "Use Paks" and "Use Io Store" is checked. Also make sure the "Build Configuration" is set to "Shipping" | <img src=https://github.com/CDDTreborn/Tekken-8-Resources/assets/67129479/bb24a9d8-25cd-47cd-8dac-92ffaebe0011> | 
@@ -85,13 +93,12 @@ Setup UE5
 Add basic resources to your project
 </summary>
 
-| | | | |
-| -- | -- | -- | -- |
-|1.|Add SKT_CH_base_msl and SKT_CH_base_prp | Download and unzip [MSL_PRP_SKT](https://github.com/CDDTreborn/Tekken-8-Resources/raw/refs/heads/main/MSL_PRP_SKT.7z). Copy the folder that says "Content" and (using Windows Explorer) paste it into the root folder of your project. Note: It's the folder where your .uproject hangs out. | Why: Tekken 8 uses a master armature/rig for the two different types used in the game: msl and prp. Whenever you import a custom model you will need to reference these SKT depending on what you're doing.|
-|2.| Add Master Material (optional) | Download [Materials_v3_1](https://mega.nz/file/NmURwC5B#wXKOwzJbKFe1nroXtJmnOV1uCysASiMTzb4ubGLMNLg). Unzip then copy and paste the "Content" folder into the root folder of your project. | Why: When modding Tekken 8 we reference material instances to use with our mesh. Two primary options are available: Use a dirty MI or an emulated MI. A dirty MI is a working material instance but you can't view it in editor and an emulated MI is one that a person has reverse-engineered so that it functions in full or part in editor as it does in game. This is for the emulated option.|
-|3.|ModdingZaibatsu Discord Resources | Look for these in the tutorials channel | Umin's Updated M_ENV_Base_Emi_CF: A UE cloth sim friendly material with masking.|
-||||Umin's Emulated "Hair_Ver7" Material (V1.0)): Should let you see how your hair would look in game when using this emulated material |
-||||Umin's Emulated Skin Material (UPDATED V1.0): This gives you all of the chars skin setup to look like they do in game but in editor. You can't use these directly but can reference them as parents for your MIs|
+| | | 
+| -- | -- |
+|0.| [Modder's Upgrade Package](https://mega.nz/file/AvFjyZYR#N_g56vobFalj5ByVMrhHnC6PtcnkZmyyxGT88jXRBRg) |
+|1.| I compiled a bunch of stuff into a single drag-and-drop package. It includes the following: Umin's emulated skin and preset materials, my emulated preset materials, the DYB for chest physics (reference), MSL and PRP skeletons, the majority of the game's default textures you can use for reference, my utility scripts for CI building, an example set of ABP and BP for bone dynamics (see Koenji guide and Sanwal's video demo).
+|2.| To install, make sure Unreal Engine is closed. Unzip the download and copy/cut the content folder... place it in the root folder of your project. Let it replace anything that may be pre-existing.|
+|3.|When you open up your project, it will likely ask if you want to import a bunch of stuff...say yes and enjoy.|
 </details>
 
 <details><summary>
