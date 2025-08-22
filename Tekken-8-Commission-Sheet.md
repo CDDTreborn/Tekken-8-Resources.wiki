@@ -56,7 +56,7 @@ Discount rates apply on future orders once the conditions are met. Project Disco
 
 <details><summary>Payment Methods</summary>
 I accept PayPal, Venmo, and CashApp. All prices are in USD.
-Projects under $25 require full payment upfront.
+Projects up to $25 require full payment upfront.
 Projects over $25 require a 50% deposit upfront and full payment before receiving any Work-in-Progress or finished works. The deposit is based on the total price before any discount is applied.
 </details>
 
