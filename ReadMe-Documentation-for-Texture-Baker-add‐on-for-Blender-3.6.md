@@ -135,10 +135,9 @@ The add-on auto-adapts to version-specific node and material differences.
 
 ---
 
-# 📘 Documentation
+# 📘 UPDATE INFORMATION
 
-For full documentation and updates:  
-👉 **https://github.com/YOURNAME/YOURREPO**
+
 
 
 
