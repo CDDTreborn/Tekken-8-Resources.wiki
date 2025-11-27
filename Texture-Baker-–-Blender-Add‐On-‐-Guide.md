@@ -120,6 +120,22 @@ To make a duplicate the new “primary,” rename it before running the tool (re
 
 ---
 
+# ⚡ Image Tools
+
+## Collect Images
+Depending on the Shader setup, it can be difficult making sure all relevant texture maps are exported for use outside of Blender. This option lets the user select a mesh and then select a destination folder for textures. The add on will cycle through every material on the selected mesh objects and save them to the identified folder. 
+
+### Usage:
+1. Select your objects.
+2. Hit Collect Images button.
+3. Navigate to a desired folder or create a new one.
+4. Once the folder is chosen the addon will put all the textures within that folder.
+NOTE: It does not change any of the texture setup on the model. If you wanted to use a texture from the destination folder you would need to set that up manually within the material node setup.
+
+The addon should not create duplicates and only save or include unique images.
+
+---
+
 # 💼 Compatibility
 
 Fully compatible with:
