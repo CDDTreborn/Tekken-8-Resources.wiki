@@ -393,7 +393,7 @@ Tables of different abbreviations in the game for various assets
 | Alisa | mnt | 18 |
 | Anna | kgr | ? |
 | Angel Jin | xxa | 117 |
-| Armor King | ? | ? |
+| Armor King | knk | ? |
 | Asuka | der | 11 |
 | Azazael | got | 32 |
 | Azucena | cat | 29 |
@@ -425,6 +425,7 @@ Tables of different abbreviations in the game for various assets
 | Lili | hms | 14 |
 | Lidia | cbr | 38 |
 | Ling | rat | 5 |
+| Miary | wkz | ? |
 | Nina | kal | 21 |
 | Paul | grf | ? |
 | Panda | ttr | ? |
