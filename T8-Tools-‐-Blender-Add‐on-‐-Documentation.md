@@ -2,6 +2,7 @@
 # T8 Tools – Blender Add-On
 
 This is a growing and evolving tool I designed to help me with modding Tekken 8; however, many of it's function can be applied to other tasks in Blender and will eventually branch out as necessity guides invention. This documentation will go over the features and their use.
+
 # ⚡ Baking Tools
 <details>
 <summary>Texture Baker and Batch Map Baking</summary>
@@ -83,16 +84,6 @@ All objects receive the UV map, and islands are automatically packed without ove
 
 ---
 
-## Blend Mode Switch
-
-<img width="244" height="155" alt="17678083379043055609949020675566" src="https://github.com/user-attachments/assets/c91ed23a-47b2-46ea-bc06-0b5fc66c8a03" />
-
-Changes the blend mode for all selected objects.
-
-Compatible with **Blender 3.6 → 4.5 LTS**.
-
----
-
 ## Quick Weight Transfer
 Transfers vertex group weights from the **active** mesh to all selected meshes. Updated to no longer use modifiers for speed and ease of use. 
 
@@ -111,6 +102,8 @@ Transfers vertex group weights from the **active** mesh to all selected meshes. 
 2. Adjust settings if necessary
 3. Apply the transfer.
 
+---
+
 ## Duplicate Material Cleanup
 Consolidates duplicate material instances.
 
@@ -128,6 +121,15 @@ Material.002
 Material
 
 To make a duplicate the new “primary,” rename it before running the tool (remove the numeric suffix).
+
+---
+
+## Modifier Pause
+
+This tool will temporarily disable modifiers for selected objects and let them be restored to help when multiple modifiers effects cause system lag or visibility issues when editing objects.
+
+<img width="242" height="256" alt="17678103069343668403089168810904" src="https://github.com/user-attachments/assets/3cbf4058-e650-4f4c-b584-b751f3ae5687" />
+
 
 </details>
 
@@ -154,6 +156,38 @@ Depending on the Shader setup, it can be difficult making sure all relevant text
 NOTE: It does not change any of the texture setup on the model. If you wanted to use a texture from the destination folder you would need to set that up manually within the material node setup.
 
 The addon should not create duplicates and only save or include unique images.
+
+</details>
+
+# ⚡ Mesh Tools
+<details>
+<summary> Blend Mode Switch, Rig Matcher, Multires Pipeline</summary>
+
+## Blend Mode Switch
+
+<img width="244" height="155" alt="17678083379043055609949020675566" src="https://github.com/user-attachments/assets/c91ed23a-47b2-46ea-bc06-0b5fc66c8a03" />
+
+Changes the blend mode for all selected objects.
+
+Compatible with **Blender 3.6 → 4.5 LTS**.
+
+---
+
+## Rig Matcher
+
+Copy the rest position of one identical rig to another as a pose which allows deformation of a parented mesh object. Since its a pose its non-destructive.
+
+<img width="259" height="272" alt="17678099944304324146802020913034" src="https://github.com/user-attachments/assets/f91397a0-6af2-4ed8-8c07-b56fdcf3e926" />
+
+---
+
+## Multires Pipeline
+
+(Experimental) In development to help expedite certain multires tools.
+
+<img width="242" height="256" alt="17678103069343668403089168810904" src="https://github.com/user-attachments/assets/96706d6f-5794-4ee5-88b8-5cd52779e72c" />
+
+
 
 </details>
 
