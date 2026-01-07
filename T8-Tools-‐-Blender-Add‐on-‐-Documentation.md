@@ -133,7 +133,17 @@ To make a duplicate the new “primary,” rename it before running the tool (re
 
 # ⚡ Image Tools
 
+<details>
+<summary>Image Tools</summary
+
 ## Collect Images
+
+Save all textures utilized in a material to help with export.
+
+
+<img width="200" height="117" alt="17678094243414036061712708763669" src="https://github.com/user-attachments/assets/4f3aa69e-2bc8-4092-89f3-aecb3ce1019f" />
+
+## Features: 
 Depending on the Shader setup, it can be difficult making sure all relevant texture maps are exported for use outside of Blender. This option lets the user select a mesh and then select a destination folder for textures. The add on will cycle through every material on the selected mesh objects and save them to the identified folder. 
 
 ### Usage:
@@ -145,7 +155,7 @@ NOTE: It does not change any of the texture setup on the model. If you wanted to
 
 The addon should not create duplicates and only save or include unique images.
 
----
+</details>
 
 # 💼 Compatibility
 
