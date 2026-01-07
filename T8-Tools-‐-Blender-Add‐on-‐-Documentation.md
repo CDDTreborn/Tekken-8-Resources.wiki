@@ -2,7 +2,7 @@
 # T8 Tools – Blender Add-On
 
 This is a growing and evolving tool I designed to help me with modding Tekken 8; however, many of it's function can be applied to other tasks in Blender and will eventually branch out as necessity guides invention. This documentation will go over the features and their use.
-# Baking Tools
+# ⚡ Baking Tools
 <details>
 <summary>Expand for more info.</summary>
 
@@ -65,9 +65,13 @@ Choose the texture map type you want to bake:
 </details>
 
 # ⚡ Quick Tools
+<details>
+<summary>Expand for more Info.</summary>
 
 ## Consolidate UVs
 Creates a new shared UV map (default name **"Consolidated"**) for all selected objects.
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/4d6b1107-a8df-4cc4-9ea2-c4d6085a91f5" />
 
 ### Usage:
 1. Select your objects.
@@ -115,6 +119,7 @@ Material
 To make a duplicate the new “primary,” rename it before running the tool (remove the numeric suffix).
 
 ---
+</details>
 
 # ⚡ Image Tools
 
