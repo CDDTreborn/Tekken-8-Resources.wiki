@@ -7,8 +7,8 @@ This is a growing and evolving tool I designed to help me with modding Tekken 8;
 
 # ✨ Texture Baker
 Texture Baker automates baking consolidated texture maps (RMA, MRA, OBD, TSE, Color, ID, Normal, etc.) from your materials using a temporary node setup. 
-<img width="365" height="336" alt="image" src="https://github.com/user-attachments/assets/ddf73792-5e4b-4c96-9acc-3c72dfc5fdc8" />
-<img width="396" height="345" alt="image" src="https://github.com/user-attachments/assets/190798ac-ac5b-45ae-8c1b-98e23e6e3a27" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/ddf73792-5e4b-4c96-9acc-3c72dfc5fdc8" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/190798ac-ac5b-45ae-8c1b-98e23e6e3a27" />
 
 
 ## Type:
