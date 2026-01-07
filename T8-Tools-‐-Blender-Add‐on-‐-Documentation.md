@@ -84,6 +84,9 @@ All objects receive the UV map, and islands are automatically packed without ove
 ---
 
 ## Blend Mode Switch
+
+<img width="244" height="155" alt="17678083379043055609949020675566" src="https://github.com/user-attachments/assets/c91ed23a-47b2-46ea-bc06-0b5fc66c8a03" />
+
 Changes the blend mode for all selected objects.
 
 Compatible with **Blender 3.6 → 4.5 LTS**.
