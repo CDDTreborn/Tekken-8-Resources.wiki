@@ -1,41 +1,36 @@
-# Texture Baker – Blender Add-On
 
-Texture Baker automates baking consolidated texture maps (RMA, MRA, OBD, TSE, Color, ID, Normal, etc.) from your materials using a temporary node setup. It also includes a suite of **Quick Tools** for UV consolidation, blend-mode changes, weight transfer, and material cleanup.
+# T8 Tools – Blender Add-On
 
----
+This is a growing and evolving tool I designed to help me with modding Tekken 8; however, many of it's function can be applied to other tasks in Blender and will eventually branch out as necessity guides invention. This documentation will go over the features and their use.
 
-# ✨ Texture Baking Workflow
+# Baking Tools
 
-## Type
+# ✨ Texture Baker
+Texture Baker automates baking consolidated texture maps (RMA, MRA, OBD, TSE, Color, ID, Normal, etc.) from your materials using a temporary node setup. 
+<img width="365" height="336" alt="image" src="https://github.com/user-attachments/assets/ddf73792-5e4b-4c96-9acc-3c72dfc5fdc8" />
+<img width="396" height="345" alt="image" src="https://github.com/user-attachments/assets/190798ac-ac5b-45ae-8c1b-98e23e6e3a27" />
+
+
+## Type:
 Choose the texture map type you want to bake:
 - **RMA** – Roughness / Metallic / AO  
 - **MRA** – Metallic / Roughness / AO  
 - **OBD** – Opacity / Black / Dirt  
 - **TSE** – Translucency / Specular / Emissive  
-- **Color**, **ID**, **Normal**, etc.
+- **Normal** - Normal Map (OpenGl)
+- **Color/PC** - Base Color with Alpha
+- **ID** - ID from Base Color (manual switch) or ID System (see ID System for more info)
+- **Diffuse/Grey** - Base Color, no Alpha. When selected an option to convert to greyscale is available.
 
----
-
-# 🧩 Bake Controls
+## Image Resolution:
+- Set width and height of baked texture
 
 ## Build / Refresh Setup
-Creates or refreshes the temporary shader setup used for baking.  
-Updates automatically when switching map types.
-
+- Sets up temporary nodes in the material shader based on the type selected. This provides an opportunity to make adjustments prior to baking.
 ## Bake
-- Bakes using the active UV map.
-- Generates an image named:
-
-(objectname)_(type)
-
-
-> **Note:** The baked image is *not auto-saved*.  
-> Save it manually from the Image Editor.
-
+- Bakes the texture according to the type and resolution. Texture gets suffix based on type and is named based on the active object. More than one object can be baked at once but make sure the active UVs don't conflict for best results. You can use the "Consolidate UVs" feature to assist with that. Bakes are not automatically saved, in image viewer save the textures.
 ## Clear Temporary Nodes
-Removes all temporary baking nodes and restores your material exactly as it was before.
-
----
+- Removes the temporary nodes created. It only will clear from objects that are selected.
 
 # ⚙️ Setup Requirements & Notes
 
@@ -53,6 +48,7 @@ Removes all temporary baking nodes and restores your material exactly as it was 
 - **ID map:**  
   - Same logic as Color but without alpha.  
   - Feed ID masks into Base Color manually.
+  - Looks for ID output if using the ID system feature.
 
 ---
 
