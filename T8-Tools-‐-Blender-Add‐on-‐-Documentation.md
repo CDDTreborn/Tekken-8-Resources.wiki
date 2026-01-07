@@ -4,7 +4,7 @@
 This is a growing and evolving tool I designed to help me with modding Tekken 8; however, many of it's function can be applied to other tasks in Blender and will eventually branch out as necessity guides invention. This documentation will go over the features and their use.
 # ⚡ Baking Tools
 <details>
-<summary>Expand for more info.</summary>
+<summary>Texture Baker and Batch Map Baking</summary>
 
 # ✨ Texture Baker
 Texture Baker automates baking consolidated texture maps (RMA, MRA, OBD, TSE, Color, ID, Normal, etc.) from your materials using a temporary node setup. 
@@ -66,7 +66,7 @@ Choose the texture map type you want to bake:
 
 # ⚡ Quick Tools
 <details>
-<summary>Expand for more Info.</summary>
+<summary>Consolidate UVs, Quick Weight Transfer, Duplicate Material Cleanup, Modifier Pause</summary>
 
 ## Consolidate UVs
 Creates a new shared UV map (default name **"Consolidated"**) for all selected objects.
