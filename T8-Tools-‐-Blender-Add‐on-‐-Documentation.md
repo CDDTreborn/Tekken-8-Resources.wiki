@@ -99,12 +99,12 @@ Transfers vertex group weights from the **active** mesh to all selected meshes. 
 <img width="253" height="213" alt="17678084654622793970799301338709" src="https://github.com/user-attachments/assets/54ce416b-daf5-4adc-b8c0-6c1724aab5db" />
 
 ### Features:
-Clear Dest Weights First: Removes weights of all selected besides active for a clean transfer. 
-Vertex mode: Nearest Face Interpolated / Nearest Vertex
-Mix Mode: Replace / Add
-Ray Distance: Default to 10.
-Object Transform: Standard Default is on.
-By Name: Default wi4hout thus is Active Group
+- Clear Dest Weights First: Removes weights of all selected besides active for a clean transfer. 
+- Vertex mode: Nearest Face Interpolated / Nearest Vertex
+- Mix Mode: Replace / Add
+- Ray Distance: Default to 10.
+- Object Transform: Standard Default is on.
+- By Name: Default wi4hout thus is Active Group
 
 ### Usage:
 1. Select target objects first, source object last (active object).
@@ -112,21 +112,23 @@ By Name: Default wi4hout thus is Active Group
 3. Apply the transfer.
 
 ## Duplicate Material Cleanup
-Consolidates duplicate material instances:
+Consolidates duplicate material instances.
+
+<img width="243" height="96" alt="17678092266146902744300035962284" src="https://github.com/user-attachments/assets/0381a9d5-36ad-4138-b699-575b5e36a932" />
+
+
+For example:
 
 Material
 Material.001
 Material.002
 
-
 → All remapped to:
 
 Material
 
-
 To make a duplicate the new “primary,” rename it before running the tool (remove the numeric suffix).
 
----
 </details>
 
 # ⚡ Image Tools
