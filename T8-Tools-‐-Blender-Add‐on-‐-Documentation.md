@@ -63,6 +63,14 @@ Choose the texture map type you want to bake:
 6. Save the generated image.
 7. Press **Clear Temporary Nodes** when finished.
 
+---
+
+## Batch Map Baking
+
+Allows batch map baking. Type specific settings will be inherited from the texture baking section. ID maps are saved as two files...a linear alpha and an RGB. Bakes are saved into a destination folder. 
+
+<img width="378" height="300" alt="17678107127944889571135625479052" src="https://github.com/user-attachments/assets/21ce24be-af18-45e6-baea-76a689fe4c14" />
+
 </details>
 
 # ⚡ Quick Tools
