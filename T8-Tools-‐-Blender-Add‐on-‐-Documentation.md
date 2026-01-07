@@ -2,8 +2,9 @@
 # T8 Tools – Blender Add-On
 
 This is a growing and evolving tool I designed to help me with modding Tekken 8; however, many of it's function can be applied to other tasks in Blender and will eventually branch out as necessity guides invention. This documentation will go over the features and their use.
-
 # Baking Tools
+<details>
+<summary>Expand for more info.</summary>
 
 # ✨ Texture Baker
 Texture Baker automates baking consolidated texture maps (RMA, MRA, OBD, TSE, Color, ID, Normal, etc.) from your materials using a temporary node setup. 
@@ -51,8 +52,6 @@ Choose the texture map type you want to bake:
   - Feed ID masks into Base Color manually.
   - Looks for ID output if using the ID system feature.
 
----
-
 # 📝 Baking Instructions
 
 1. Select all mesh objects to bake.
@@ -63,7 +62,7 @@ Choose the texture map type you want to bake:
 6. Save the generated image.
 7. Press **Clear Temporary Nodes** when finished.
 
----
+</details>
 
 # ⚡ Quick Tools
 
