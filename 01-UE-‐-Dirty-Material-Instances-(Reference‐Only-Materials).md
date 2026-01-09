@@ -102,3 +102,61 @@ They point to content that already exists in the game.
 ## How Dirty MIs Are Resolved
 
 When a mesh loads, it effectively asks:
+
+Load the material instance at this exact path
+
+If the path and name match what exists in the game:
+- The material loads correctly
+
+If they do not match:
+- The material fails to load
+
+This is why correct placement and naming are required.
+
+---
+
+## Common Beginner Mistakes
+
+- Expecting the material to look correct in the editor
+- Trying to adjust parameters on a dirty MI
+- Renaming the asset for readability
+- Moving the asset to a custom folder
+- Assuming Unreal will “find” the material anyway
+
+All of these will cause confusion or failure.
+
+---
+
+## When to Use Dirty MIs
+
+Use dirty MIs when:
+- You want the game’s exact look
+- You do not need to customize materials
+- You are setting up references only
+- You want to move fast without rebuilding shaders
+
+---
+
+## When to Move On
+
+If you want to:
+- See the material in the editor
+- Adjust colors or textures
+- Preview changes before packaging
+- Customize ID channels or color tables
+
+Then you need **emulated materials**.
+
+That is the next guide.
+
+---
+
+## Stop Here
+
+If you understand:
+- Why dirty MIs look wrong in the editor
+- Why they still work in-game
+- Why path and naming matter
+
+You are ready to continue.
+
