@@ -43,7 +43,7 @@ FModel is used to:
 FModel is a **core tool** for Tekken modding.
 
 > This guide does not explain how to use FModel.  
-> See: **[LINK: FModel setup and usage guide]**
+> See: https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Resources-%E2%80%90-FModel-Setup-and-Basic-Use.
 
 ---
 
@@ -78,7 +78,6 @@ You are responsible for finding and installing the correct import add-ons.
 Blender supports:
 - **PSK** (commonly used)
 - **glTF**
-- **UE model format** (newer FModel versions)
 
 Recommendations:
 - Blender 3.6 → PSK
@@ -101,8 +100,8 @@ These are available through:
 - Modding Zaibatsu Discord
 - Community setup guides
 
-> See: **[LINK: Unreal Engine setup guide]**
-
+> See: 
+https://github.com/CDDTreborn/Tekken-8-Resources/wiki
 ---
 
 ### Visual Studio
@@ -159,9 +158,10 @@ Sources include:
 - GitHub repositories
 
 > Links will be provided here later:
-> - **[LINK: Base mesh resources]**
-> - **[LINK: Rig resources]**
-
+- By Umin: https://discord.com/channels/463113467738456067/1418582908125315133
+- CDDT Fenales: 
+https://mega.nz/file/puti0YjR#PRO5Y3zjwF759AdyrEdBtzIY-XdCbkmy4KzW2KMqRLw
+- CDDT Males: https://mega.nz/file/onUxFIzT#SW0bUm1azrodS8qaraTRIT4LTdFLCESFhFoKL6EQ9JU
 ---
 
 ## Optional — Viewer / Extraction Tools
