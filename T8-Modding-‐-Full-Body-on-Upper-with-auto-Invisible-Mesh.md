@@ -99,10 +99,3 @@ Examle BCI in your mod:
 <img width="925" height="777" alt="image" src="https://github.com/user-attachments/assets/0ecb6c49-b1c6-45bb-a6be-c7ab902dff52" />
 
 
-
-
-
-
-
-
-
