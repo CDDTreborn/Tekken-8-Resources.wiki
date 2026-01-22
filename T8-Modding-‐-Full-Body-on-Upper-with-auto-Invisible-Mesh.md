@@ -1,6 +1,9 @@
 # Objective
 
 This guide will help you create your mod so that a full body item can be placed on an upper body slot and when the user equips specified lower and shoe items they will be hidden ONLY when your mudded upper is equipped.
+
+Credit:  All credit goes to Fertexhid on the Modding Zaibatsu for sharing this tech. I'm just putting it here for posterity and a future reference for myself and anyone else that's interested.
+
 ---
 # Create your Invisible Mesh Setup
 
