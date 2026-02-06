@@ -6,10 +6,8 @@ Update: This is a link to a mega folder where I'll put the mods I create through
 Mega Folder: https://mega.nz/folder/dnElQLYD#dh2FQqRtW-LRIiQPvAnseA
 
 ### Tekken 8 Patch 1.11 Project Fix Guide
-- [Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-%E2%80%90-Patch-1.11-Fix-for-Modders-(Credit-A5tronomy,-Remix,-Peek))
-- If you already have a custom project then apply either fix in the guide 
-- If you don't already have a custom project then use [Peek's Project](https://github.com/peek6/Polaris-Project) instead of the one listed in the starter guide.
-- Once a consolidated project is available this section will be updated.
+- No longer required when using the updated engine an project. 
+- Will update if new patch breaks mods
 
 ## Level 0 (Getting setup and basic information)
 - [T8 Starter Guide](https://github.com/CDDTreborn/Tekken-8-Resources/wiki/T8-Starter's-Guide)
