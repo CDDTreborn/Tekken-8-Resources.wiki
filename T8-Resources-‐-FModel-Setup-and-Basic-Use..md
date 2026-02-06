@@ -1,6 +1,7 @@
 0. Get Fmodel: https://fmodel.app/
 
-1. Download Mappings File: https://github.com/CDDTreborn/Tekken-8-Resources/blob/main/Mappings.usmap (Updated 22 Aug 2024)
+1. Download Mappings File:
+https://github.com/CDDTreborn/Tekken-8-Resources/blob/main/T8_mapping_01_28_2026.usmap
    
 2. Open FModel and set your Directory
 
