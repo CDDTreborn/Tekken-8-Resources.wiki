@@ -19,7 +19,7 @@ _At the time of this guide, Umin has information on setup on the ModdingZaibatsu
 ## **Step 2:** Load a tkdata ready mod.
 1. Download the mod as usual for any regular mod and put it in your "mods" folder...any name is usually fine as long as it is not "~mods" which is primarily only used for audio mods. This is the mod made up of the 3 mod files (.pak, .utoc, .ucas).
 
-2. There will be a file ending with *.tkmod. place this in ...steam\steamapps\common\TEKKEN 8\Polaris\Binaries\Mods\tkmod\*.tkmod. This is necessary for the mod to actually be seen and loaded into the game.
+2. There will be a file ending with *.tkmod. place this in ...\steamapps\common\TEKKEN 8\Polaris\Content\Binary\Mods\tkmod\*.tkmod. This is necessary for the mod to actually be seen and loaded into the game.
 
 ## Step 3: Turn on Tekken 8 and enjoy. 
 1. If you want to do a little more with the tool then check out the next section aimed towards modders.
